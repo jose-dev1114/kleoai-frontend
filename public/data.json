@@ -1,0 +1,1491 @@
+{
+  "channels": [
+    {
+      "type": "FACEBOOK",
+      "name": "Facebook page",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_1",
+      "selected": false
+    },
+    {
+      "type": "X",
+      "name": "Twitter Profile",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_2",
+      "selected": true
+    },
+    {
+      "type": "PINTEREST",
+      "name": "Pinterest page",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_3",
+      "selected": false
+    },
+    {
+      "type": "LINKEDIN",
+      "name": "Linkedin Profile",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_4",
+      "selected": false
+    },
+    {
+      "type": "BUSINESS",
+      "name": "Business",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_5",
+      "selected": false
+    },
+    {
+      "type": "INSTAGRAM",
+      "name": "Instagram Page",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "channel_6",
+      "selected": true
+    }
+  ],
+  "members": [
+    {
+      "name": "Kris",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "member_1",
+      "selected": false
+    },
+    {
+      "name": "Aldo",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "member_2",
+      "selected": true
+    },
+    {
+      "name": "Andree",
+      "avatar": "https://i.ibb.co/drJdcVn/image-2.png",
+      "id": "member_3",
+      "selected": true
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag_1",
+      "hex": "22C55E",
+      "name": "Tag #1"
+    },
+    {
+      "id": "tag_2",
+      "hex": "007AFF",
+      "name": "Tag #2"
+    },
+    {
+      "id": "tag_3",
+      "hex": "E23636",
+      "name": "Tag #3"
+    }
+  ],
+  "orgsDummy": [
+    {
+      "onsite": false,
+      "orgName": "Bc.Partners",
+      "orgSlug": "bc-partners",
+      "orgAvatar": "https://i.imgur.com/jXgKF0H.png"
+    },
+    {
+      "onsite": true,
+      "orgName": "Kleo Team",
+      "orgSlug": "kleo-team",
+      "orgAvatar": "https://i.ibb.co/drJdcVn/image-2.png"
+    }
+  ],
+  "dummyEvents": {
+    "20-03-2025": {
+      "20-03-2025-12": [
+        {
+          "postId": "12345678",
+          "postTime": "2025-03-20T12:00:00",
+          "platforms": ["INSTAGRAM", "X"],
+          "status": "POSTED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        },
+        {
+          "postId": "87654134",
+          "postTime": "2024-11-20T12:00:00",
+          "platforms": ["FACEBOOK", "LINKEDIN"],
+          "status": "DRAFT",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        },
+        {
+          "postId": "876542324",
+          "postTime": "2024-11-20T12:00:00",
+          "platforms": ["FACEBOOK", "LINKEDIN"],
+          "status": "POSTED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "26-11-2024": {
+      "26-11-2024-12": [
+        {
+          "postId": "12345622",
+          "postTime": "2024-11-26T12:00:00",
+          "platforms": ["INSTAGRAM", "X"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "theSocials": {
+            "INSTAGRAM": {
+              "photos": ["https://i.ibb.co/F7yWGD8/image-1.png"],
+              "text": "lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua  ",
+              "postType": "POST"
+            },
+            "FACEBOOK": {
+              "photos": ["https://i.ibb.co/F7yWGD8/image-1.png"],
+              "text": "lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua  ",
+              "postType": "POST"
+            },
+            "LINKEDIN": {
+              "photos": ["https://i.ibb.co/F7yWGD8/image-1.png"],
+              "text": "lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua  ",
+              "postType": "POST"
+            }
+          }
+        },
+        {
+          "postId": "87654321",
+          "postTime": "2024-11-26T12:00:00",
+          "platforms": ["FACEBOOK", "LINKEDIN"],
+          "status": "DRAFT",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        },
+        {
+          "postId": "876544552",
+          "postTime": "2024-11-26T12:00:00",
+          "platforms": ["FACEBOOK", "LINKEDIN"],
+          "status": "DRAFT",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "05-11-2024": {
+      "05-11-2024-10": [
+        {
+          "postId": "11223344",
+          "postTime": "2024-11-05T10:00:00",
+          "platforms": ["X", "PINTEREST", "BUSINESS"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        },
+        {
+          "postId": "11223345",
+          "postTime": "2024-11-05T10:00:00",
+          "platforms": ["X", "PINTEREST", "BUSINESS"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ],
+      "05-11-2024-17": [
+        {
+          "postId": "99887766",
+          "postTime": "2024-11-05T17:00:00",
+          "platforms": ["INSTAGRAM"],
+          "status": "POSTED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "07-11-2024": {
+      "07-11-2024-08": [
+        {
+          "postId": "55443322",
+          "postTime": "2024-11-07T08:00:00",
+          "platforms": ["FACEBOOK", "INSTAGRAM"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ],
+      "07-11-2024-16": [
+        {
+          "postId": "66778899",
+          "postTime": "2024-11-07T16:00:00",
+          "platforms": ["BUSINESS"],
+          "status": "DRAFT",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "08-11-2024": {
+      "08-11-2024-12": [
+        {
+          "postId": "99882211",
+          "postTime": "2024-11-08T12:00:00",
+          "platforms": ["FACEBOOK", "PINTEREST"],
+          "status": "POSTED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "09-11-2024": {
+      "09-11-2024-09": [
+        {
+          "postId": "77665544",
+          "postTime": "2024-11-09T09:00:00",
+          "platforms": ["INSTAGRAM", "BUSINESS"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ],
+      "09-11-2024-15": [
+        {
+          "postId": "33445566",
+          "postTime": "2024-11-09T15:00:00",
+          "platforms": ["LINKEDIN", "X"],
+          "status": "DRAFT",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    },
+    "10-11-2024": {
+      "10-11-2024-13": [
+        {
+          "postId": "11229988",
+          "postTime": "2024-11-10T13:00:00",
+          "platforms": ["FACEBOOK", "INSTAGRAM", "PINTEREST"],
+          "status": "FAILED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ],
+      "10-11-2024-18": [
+        {
+          "postId": "22334455",
+          "postTime": "2024-11-10T18:00:00",
+          "platforms": ["X"],
+          "status": "SCHEDULED",
+          "poster": {
+            "id": "234",
+            "name": "paxy",
+            "avatar": "https://i.ibb.co/F7yWGD8/image-1.png"
+          },
+          "tags": [
+            {
+              "name": "New",
+              "hex": "34C759",
+              "id": "346asdf",
+              "index": 1
+            },
+            {
+              "name": "Photography",
+              "hex": "FC0",
+              "id": "asd532f",
+              "index": 2
+            },
+            {
+              "name": "September",
+              "hex": "00C7BE",
+              "id": "a23sdf",
+              "index": 3
+            },
+            {
+              "name": "New",
+              "hex": "AF52DE",
+              "id": "asasdfvd12f",
+              "index": 4
+            },
+            {
+              "name": "Drinks",
+              "hex": "FF3535",
+              "id": "as432df",
+              "index": 5
+            }
+          ],
+          "allPosts": [
+            {
+              "social": "INSTAGRAM",
+              "data": {}
+            },
+            {
+              "social": "FACEBOOK",
+              "data": {}
+            },
+            {
+              "social": "BUSINESS",
+              "data": {}
+            },
+            {
+              "social": "X",
+              "data": {}
+            },
+            {
+              "social": "PINTEREST",
+              "data": {}
+            },
+            {
+              "social": "LINKEDIN",
+              "data": {}
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "images": [
+    "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0",
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+    "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "https://fastly.picsum.photos/id/823/500/300.jpg?hmac=phNJCwdpwzfg5G6UjSU7jfWjrQJI1kos_DqDyPoXGQY",
+    "https://fastly.picsum.photos/id/992/500/300.jpg?hmac=I6HqPBEKECdlt_jEOlz-yCy1S62UCrn700t9aEt2haI",
+    "https://fastly.picsum.photos/id/363/500/300.jpg?hmac=LZnmPmpU0TqF3LE_p3fn--rmS-Qwlc3pXmBS-Aax_2k",
+    "https://fastly.picsum.photos/id/1020/500/300.jpg?hmac=wQnwur75CWW-ePhVt0YHhJ9al2JQuBlEv_LJv6nbdLg",
+    "https://fastly.picsum.photos/id/276/500/300.jpg?hmac=eEQlx3YhalOOHmi18XK5j0OmHGXMta93XNu2TnPe8kU",
+    "https://fastly.picsum.photos/id/521/500/300.jpg?hmac=6GO9YUpGPijckdqszJs2XrAOD3dDhtdVQXHkMRphjRE",
+    "https://fastly.picsum.photos/id/902/500/300.jpg?hmac=95zI0jikRG0n4KB1siaAPfnLB4kJfNNzPVKkHIK6Uqs",
+    "https://fastly.picsum.photos/id/243/500/300.jpg?hmac=niCH0Q-w3SN54ETaNoUWMVEvq5bZW0ndx76HRvBMBAE",
+    "https://fastly.picsum.photos/id/465/500/300.jpg?hmac=YI0QyDDPy00-qG_IUJVXmJtyZI8zWSUw4A2yuCYBHUU",
+    "https://fastly.picsum.photos/id/889/500/300.jpg?hmac=ocU6KYS2s0Y-CI8QwIsNLdPyTDKt3dedfhLGT6676Ms",
+    "https://fastly.picsum.photos/id/66/500/300.jpg?hmac=8N1GrdhjLZzLsBRAXWQvAKfMNNwPjC7img6_USCq3-c",
+    "https://fastly.picsum.photos/id/76/500/300.jpg?hmac=SG6vTqxIU2jIrg9ovA4f7vaY-iZ3H4V2x_6k7KoPrxk"
+  ],
+  "genPosts": [
+    {
+      "enabled": ["FACEBOOK"],
+      "currentTab": "FACEBOOK",
+      "date": "2024-11-12T07:22:00",
+      "postType": "STORY",
+      "id": "Ad3F5ogesgd2DE",
+      "tags": [
+        {
+          "name": "New",
+          "hex": "34C759",
+          "id": "346asdf",
+          "index": 1
+        },
+        {
+          "name": "Photography",
+          "hex": "FC0",
+          "id": "asd532f",
+          "index": 2
+        },
+        {
+          "name": "September",
+          "hex": "00C7BE",
+          "id": "a23sdf",
+          "index": 3
+        },
+        {
+          "name": "New",
+          "hex": "AF52DE",
+          "id": "asasdfvd12f",
+          "index": 4
+        },
+        {
+          "name": "Drinks",
+          "hex": "FF3535",
+          "id": "as432df",
+          "index": 5
+        }
+      ],
+      "photos": [
+        "https://img.freepik.com/premium-photo/aesthetic-wallpapers-desktop-mobile_1046319-7885.jpg",
+        "https://images.alphacoders.com/437/thumb-1920-437461.jpg"
+      ],
+      "text": ""
+    },
+    {
+      "enabled": ["FACEBOOK"],
+      "currentTab": "FACEBOOK",
+      "date": "2024-11-12T07:22:00",
+      "postType": "STORY",
+      "id": "Ad3F5ogasdard2DE",
+      "tags": [
+        {
+          "name": "New",
+          "hex": "34C759",
+          "id": "346asdf",
+          "index": 1
+        },
+        {
+          "name": "Photography",
+          "hex": "FC0",
+          "id": "asd532f",
+          "index": 2
+        },
+        {
+          "name": "September",
+          "hex": "00C7BE",
+          "id": "a23sdf",
+          "index": 3
+        },
+        {
+          "name": "New",
+          "hex": "AF52DE",
+          "id": "asasdfvd12f",
+          "index": 4
+        },
+        {
+          "name": "Drinks",
+          "hex": "FF3535",
+          "id": "as432df",
+          "index": 5
+        }
+      ],
+      "photos": [
+        "https://img.freepik.com/premium-photo/aesthetic-wallpapers-desktop-mobile_1046319-7885.jpg",
+        "https://images.alphacoders.com/437/thumb-1920-437461.jpg"
+      ],
+      "text": ""
+    }
+  ],
+  "dummyHistoryChat": [
+    {
+      "id": "123",
+      "title": "New Operating Hours",
+      "description": "A single post about new store hour announcement. New things going about this.",
+      "status": "SCHEDULED",
+      "date": "2024-11-12T07:22:00",
+      "isMultiPost": false,
+      "tags": []
+    },
+    {
+      "id": "456",
+      "title": "Summer Collection Launch",
+      "description": "Multi-platform campaign announcing our new summer fashion collection across social media.",
+      "status": "DRAFT",
+      "date": "2024-12-01T09:00:00",
+      "isMultiPost": true,
+      "tags": [
+        {
+          "name": "Fashion",
+          "hex": "FF6B6B",
+          "id": "tag_fashion_1",
+          "index": 1
+        },
+        {
+          "name": "Summer",
+          "hex": "4ECDC4",
+          "id": "tag_summer_1",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "id": "789",
+      "title": "Holiday Special Promotion",
+      "description": "End of year sale announcement with special discounts and offers for the holiday season.",
+      "status": "POSTED",
+      "date": "2024-12-15T14:30:00",
+      "isMultiPost": true,
+      "tags": [
+        {
+          "name": "Sale",
+          "hex": "FF9F1C",
+          "id": "tag_sale_1",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "id": "101",
+      "title": "Customer Appreciation Day",
+      "description": "Special event announcement for our loyal customers with exclusive deals and surprises.",
+      "status": "SCHEDULED",
+      "date": "2024-11-25T11:00:00",
+      "isMultiPost": false,
+      "tags": []
+    },
+    {
+      "id": "202",
+      "title": "New Product Launch - Smart Home Series",
+      "description": "Introducing our latest smart home devices with innovative features and connectivity.",
+      "status": "FAILED",
+      "date": "2024-11-18T16:45:00",
+      "isMultiPost": true,
+      "tags": [
+        {
+          "name": "Technology",
+          "hex": "00BBF9",
+          "id": "tag_tech_1",
+          "index": 1
+        },
+        {
+          "name": "SmartHome",
+          "hex": "00F5D4",
+          "id": "tag_smarthome_1",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "id": "303",
+      "title": "Weekly Recipe Series",
+      "description": "Healthy breakfast recipes featuring seasonal ingredients and quick preparation tips.",
+      "status": "POSTED",
+      "date": "2024-11-20T08:15:00",
+      "isMultiPost": false,
+      "tags": [
+        {
+          "name": "Food",
+          "hex": "FF006E",
+          "id": "tag_food_1",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "id": "404",
+      "title": "Black Friday Preview",
+      "description": "Sneak peek of our biggest deals and exclusive offers for Black Friday shopping event.",
+      "status": "SCHEDULED",
+      "date": "2024-11-22T10:00:00",
+      "isMultiPost": true,
+      "tags": []
+    },
+    {
+      "id": "505",
+      "title": "Sustainability Initiative",
+      "description": "Announcing our new eco-friendly packaging and sustainable business practices.",
+      "status": "DRAFT",
+      "date": "2024-12-05T13:20:00",
+      "isMultiPost": false,
+      "tags": [
+        {
+          "name": "Sustainability",
+          "hex": "3A5A40",
+          "id": "tag_sustain_1",
+          "index": 1
+        },
+        {
+          "name": "Environment",
+          "hex": "588157",
+          "id": "tag_env_1",
+          "index": 2
+        }
+      ]
+    },
+    {
+      "id": "606",
+      "title": "Team Spotlight Series",
+      "description": "Meet our talented team members and learn about their roles and experiences.",
+      "status": "SCHEDULED",
+      "date": "2024-11-28T15:00:00",
+      "isMultiPost": true,
+      "tags": [
+        {
+          "name": "Team",
+          "hex": "FF595E",
+          "id": "tag_team_1",
+          "index": 1
+        }
+      ]
+    },
+    {
+      "id": "707",
+      "title": "Winter Wellness Guide",
+      "description": "Tips and products for maintaining health and wellness during the winter season.",
+      "status": "DRAFT",
+      "date": "2024-12-10T09:30:00",
+      "isMultiPost": false,
+      "tags": []
+    }
+  ]
+}

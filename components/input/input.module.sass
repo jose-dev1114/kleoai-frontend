@@ -1,0 +1,43 @@
+.inputContainer
+  display: flex
+  flex-direction: column
+  position: relative
+  width: 100%
+
+.simpleInput
+  border-radius: 6px
+  border: 1px solid #E5E7EB
+  background: #FFF
+  height: 32px
+  width: 100%
+  padding: 0 12px
+  color: #030712
+  font-family: Inter
+  font-size: 12px
+  &::placeholder
+    color: #9CA3AF
+    font-family: Inter
+  &:disabled
+    border: none
+    padding: 0
+    color: #374151
+    transition: border-color 0.3s
+
+  &:focus
+    border-color: #40a9ff
+
+  &.inputError
+    border-color: #ff4d4f
+
+.errorMessage
+  color: #E23636
+  font-size: 10px
+  font-weight: 500
+  position: absolute
+  right: 1px
+  padding: 5px 0
+  background: #fff
+  padding-right: 11px
+  padding-left: 4px
+  top: 50%
+  transform: translateY(-50%)

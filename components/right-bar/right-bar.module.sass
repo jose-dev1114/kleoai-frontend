@@ -1,0 +1,1697 @@
+@import '../../styles/_sassVariables'
+@import '../../styles/_animation'
+
+.rightBarContainer
+  display: flex
+  height: 100%
+  .rightBar
+    min-width: $rightBarWidth
+    background: #030712
+    height: 100%
+    padding: 12px 10px
+    display: flex
+    justify-content: space-between
+    flex-direction: column
+    align-items: center
+    z-index: 99
+    .mascotContainer
+      display: flex
+      justify-content: center
+      cursor: pointer
+      position: relative
+      height: 35px
+      .mascotSvg
+        top: 50%
+        left: 50%
+        transition: 0.3s
+        transform: translate(-50%, -50%)
+        position: absolute
+    .upperNavigations, .lowerPart
+      justify-content: center
+      align-items: center
+      margin-top: 24px
+      display: flex
+      flex-direction: column
+      gap: 4px
+      .eachNavigatoin
+        height: 36px
+        aspect-ratio: 1/1
+        display: flex
+        justify-content: center
+        align-items: center
+        cursor: pointer
+        border-radius: 6px
+        transition: 0.2s
+        &:hover
+          background: #F9FAFB
+        // svg
+        //   fill: #D1D5DB !important
+      .liveSupport
+        &:hover
+          background: #008F5F
+          >svg
+            path
+              fill: #F9FAFB
+
+.iconlottie
+  width: 25px
+  height: 25px
+  stroke: #000
+
+.chatParentContainer
+  background: #030712
+  height: 100%
+  width: 0
+  transition: width 0.3s
+  border-right: 1px solid #111827
+  z-index: 10
+  @media (max-width: 1594px)
+    position: absolute
+    bottom: 0
+    top: 0
+    right: 53px
+  .chatContainer
+    min-width: 424px
+    width: 424px
+    padding: 16px
+    display: flex
+    flex-direction: column
+    flex-flow: column
+    height: 100%
+    .firstRow
+      display: flex
+      justify-content: space-between
+      align-items: center
+      .leftPart
+        display: flex
+        align-items: center
+        gap: 18.8px
+        .mascotSvg
+        >h1
+          color: #F9FAFB
+          font-size: 16px
+          font-weight: 600
+      .rightPart
+        display: flex
+        align-items: center
+        gap: 8px
+        .historyBtn
+          border-radius: 6px
+          background: #111827
+          color: #F9FAFB
+          font-size: 12px
+          font-weight: 600
+          height: 36px
+        .newChatBtn
+          height: 36px
+          border-radius: 6px
+          font-size: 12px
+          background: #F723F7
+          color: #fff
+          padding: 0 12px
+          svg
+            height: 12px
+            path
+
+              fill: #fff
+          &:disabled
+            background: #111827
+            color: #6B7280
+            svg
+              path
+                fill: #6B7280
+    .messagesContainer
+      margin-top: 20px
+      overflow-y: auto
+      overflow-x: hidden
+      flex: 1 1 auto
+      padding-bottom: 20px
+      .examplePrompt
+        border-radius: 12px
+        background: #111827
+        padding: 16px
+        .firtRow
+          display: flex
+          align-items: center
+          justify-content: space-between
+          >h3
+            color: #F9FAFB
+            font-size: 12px
+            font-weight: 600
+          .rightPart
+            display: flex
+            align-items: center
+            gap: 6px
+            .reGenBtn
+              border-radius: 6px
+              background: #030712
+              transition: background 0.2s
+              svg
+                fill: none
+              &:hover
+                background: #1F2937
+            .useBtn
+              color: #F9FAFB
+              font-size: 12px
+              border-radius: 6px
+              background: #F723F7
+              font-weight: 600
+              transition: background 0.2s
+              &:hover
+                background: #F953F9
+
+        .examplePromptContent
+          color: #9CA3AF
+          font-size: 12px
+          margin-top: 15px
+          line-height: 170%
+    .bottomPart
+      display: flex
+      flex-direction: column
+      .instrctionText
+        color: #9CA3AF
+        font-size: 10px
+        margin: 12px 0
+      .tabsContainer
+        display: flex
+        align-items: center
+        padding-left: 3px
+        gap: 28px
+        margin-bottom: 16px
+        .tab
+          display: flex
+          gap: 8px
+          align-items: center
+          justify-content: center
+          height: 36px
+          cursor: pointer
+          position: relative
+          >svg
+            path
+              transition: 0.25s
+          >p
+            color: #9CA3AF
+            transition: 0.25s
+            font-size: 12px
+            font-weight: 600
+            cursor: pointer
+          .borderBottom
+            position: absolute
+            height: 1px
+            width: 0%
+            display: block
+            bottom: 0
+            left: 0
+            cursor: pointer
+            transition: width 0.3s
+            background-color: #F723F7
+        .activeTab
+          >svg
+            path
+              fill: #F723F7
+          >p
+            color: #F723F7
+          .borderBottom
+            width: 100%
+        .resetButton
+          border-radius: 6px
+          background: var(--Greys-grey-900, #111827)
+          margin-left: 10px
+          svg
+            transform: rotateY(180deg)
+            fill: none
+            path
+              stroke: #9CA3AF!important
+          &:hover
+            background: #222d43
+      .lastRow
+        margin-top: 16px
+        display: flex
+        align-items: center
+        justify-content: space-between
+        svg
+          height: 16px
+      .kleoDisclaimer
+        color: #9CA3AF
+        font-size: 10px
+        margin-top: 16px
+        // text-align: center
+.textAreaChat
+  border-radius: 7px
+  background: var(--Greys-grey-900, #111827)
+  padding: 16px
+  display: flex
+  flex-direction: column
+  flex-flow: column
+  transition: border-color 0.2s ease
+  .attacedfilesContainer
+    display: flex
+    width: 100%
+    overflow: auto
+    gap: 10px
+    margin-bottom: 16px
+    &::-webkit-scrollbar
+      width: 4px
+      height: 3px
+      border-radius: 50%
+    &::-webkit-scrollbar-thumb
+      background-color: #6b72807a
+      border-radius: 10px
+
+  .textContainer
+    position: relative
+    width: 100%
+    min-height: 78px
+    padding-bottom: 24px
+    .editibleContent
+      width: 100%
+      outline: none
+      font-size: 12px
+      line-height: 24px
+      white-space: pre-wrap
+      word-break: break-word
+      max-height: 254px
+      min-height: 100%
+      cursor: text
+      &:empty:before
+        content: attr(data-placeholder)
+        color: #9CA3AF
+        font-size: 12px
+        position: absolute
+        top: 0
+        left: 0
+        width: 100%
+        height: 100%
+        color: var(--Greys-grey-600, #4B5563)
+        font-family: Inter
+        font-size: 12px
+        font-style: normal
+        font-weight: 400
+        line-height: 170%
+
+      &::-webkit-scrollbar
+        width: 6px
+
+      &::-webkit-scrollbar-track
+        background: transparent
+
+      &::-webkit-scrollbar-thumb
+        background: var(--grey-300)
+        border-radius: 3px
+
+      &::-webkit-scrollbar-thumb:hover
+        background: var(--grey-400)
+    .autoComplete
+      position: absolute
+      bottom: 0
+      z-index: 1
+      display: none
+      left: 0
+      color: #9CA3AF
+      font-size: 12px
+      font-weight: 400
+      pointer-events: none
+
+.controlsContainer
+  display: flex
+  align-items: center
+  justify-content: space-between
+  .genContextBtn
+    color: #F723F7
+    font-size: 12px
+    font-weight: 500
+    padding: 0
+    height: 32px
+    >svg
+      height: 10px
+      path
+        fill: #F723F7
+  .rightPart
+    display: flex
+    align-items: center
+    gap: 8px
+    .counter
+      color: #6b7280
+      font-size: 10px
+      font-weight: 500
+      align-self: flex-end
+      display: flex
+      align-items: center
+      height: 26px
+      margin-right: 4px
+    .attachBtn
+      border-radius: 7px
+      background: #030712
+      position: relative
+      overflow: hidden
+      .attachedFileInput
+        position: absolute
+        bottom: 0
+        background: red
+        left: 0
+        width: 55px
+        height: 55px
+        opacity: 0
+        cursor: pointer
+    .sendBtn
+      border-radius: 7px
+      background: #F723F7
+      &:disabled
+        background: #1F2937
+        color: #374151
+        svg
+          path
+            fill: #374151
+
+.dropdownsContainer
+  display: flex
+  gap: 12px
+  .dropdownTrigger
+    width: 204px
+    border-radius: 6px
+    background: #111827
+    cursor: pointer
+    height: 36px
+    display: flex
+    align-items: center
+    padding: 0 10px
+    margin-top: 16px
+    margin-bottom: 16px
+    justify-content: space-between
+    >p
+      color: #9CA3AF
+      font-size: 12px
+      display: flex
+      font-weight: 600
+      align-items: center
+      >span
+        margin-right: 4px
+        height: 24px
+        aspect-ratio: 1/1
+        font-size: 14px
+        display: flex
+        justify-content: center
+        align-items: center
+    .greyIconArrow
+      margin-right: 4px
+      transition: 0.2s
+    .openedDropdown
+      transform: rotate(180deg)
+  .toneTrigger
+    width: 126px
+  .emojiUsageTrigger
+    width: 120px
+.dropdownContent
+  border-radius: 6px
+  border: 1px solid #111827
+  background: #030712
+  padding: 5px
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  .dropdownLabel
+    color: #F9FAFB
+    font-size: 12px
+    margin-left: 12px
+    padding: 0
+    font-weight: 600
+  .brandVoiceLabel
+    height: 28px
+    display: flex
+    align-items: center
+  .sepLine
+    background-color: #1F2937
+  .dropdownMenuGroup
+    .dropdownItem
+      margin-top: 4px
+      border-radius: 6px
+      display: flex
+      align-items: center
+      cursor: pointer
+      padding: 4px 8px 4px 12px
+      .itemP
+        display: flex
+        gap: 4px
+        cursor: pointer
+        align-items: center
+        color: #9CA3AF
+        font-size: 12px
+        font-weight: 500
+        >span
+          width: 24px
+          aspect-ratio: 1/1
+          display: flex
+          align-items: center
+          justify-content: center
+          font-size: 14px
+      &:hover
+        background: #0c1221
+      .brandVoiceP
+        color: #F9FAFB
+    .checkedItem
+      background: #111827
+      .itemP
+        color: #F9FAFB
+      svg
+    .disabledTone
+      opacity: 0.5!important
+      cursor: default!important
+      .itemP
+        cursor: default!important
+      &:hover
+        background: transparent!important
+
+    .genContextBtn
+      height: 32px
+      padding: 0 12px
+      color: #F723F7
+      font-size: 12px
+      font-weight: 500
+      gap: 4px
+      margin-bottom: 13px
+
+.toneDropDown
+  width: 126px
+.emojiUsageContent
+  width: 120px
+
+.socialTabs
+  display: flex
+  align-items: center
+  gap: 8px
+  .eachSocialDivContainer
+    position: relative
+    .failedSvg
+      position: absolute
+      top: 0
+      right: 0
+      transform: translate(25%, -25%)
+      // z-index: 99
+  .eachSocialDiv
+    height: 32px
+    aspect-ratio: 1/1
+    // width: 91px
+    display: flex
+    align-items: center
+    border-radius: 6px
+    gap: 4px
+    // justify-content: 
+    padding: 0 8px
+    transition: all 0.3s ease
+    background: #111827
+    overflow: hidden
+    cursor: pointer
+    align-items: center
+    position: relative
+
+    .switchButton
+      border-radius: 6px
+      position: absolute
+      right: 8px
+      top: 50%
+      transform: translateY(-50%)
+      animation: fade 0.3s
+      min-width: 20px
+      svg
+        height: 16px
+    span
+      color: #374151
+      font-size: 10px
+      white-space: nowrap
+      font-weight: 600
+      text-transform: capitalize
+      // animation: fade 0.3s
+      // margin-left: 4px
+    >svg
+      min-height: 16px
+      min-width: 16px
+
+    &:hover
+      .switchButton
+        opacity: 1
+
+    span
+      transition: all 0.3s ease
+
+  .activeEachSocial
+    padding: 6px 8px
+    >svg
+      height: 20px
+      min-width: 20px
+    >p
+      font-size: 10px
+      color: #374151
+      font-weight: 600
+      text-transform: capitalize
+      transition: 0.3s
+      white-space: nowrap
+      transform: translateY(-0.5px)
+    .trashIcon
+      height: 16px
+      width: 16px
+      min-width: 16px
+      margin-left: 4px
+      &:hover
+        path
+          stroke: #EF4444
+  .disalbedSocial
+    cursor: default
+    // cursor: not-allowed
+.btnn
+  cursor: pointer
+  height: 16px
+  width: 16px
+  display: flex
+  align-items: flex-end
+  justify-content: center
+  border: 1px solid #9CA3AF
+  border-radius: 3px
+  color: #4B5563
+  font-size: 13px
+  font-weight: 500
+  &:hover
+    color: #fff
+    border-color: #F723F7
+.checkbox
+  &:hover
+  svg
+    path
+      fill: #fff
+
+.disclaimerTooltipContent
+  color: #F9FAFB
+  font-size: 10px
+  border-radius: 6px
+  background: #111827
+  width: 166px
+  padding: 12px 6px
+  text-align: center
+  box-shadow: 0px 2px 4px -2px rgba(0, 0, 0, 0.10)
+
+.promptTextArea
+  background: #111827
+  color: #F9FAFB
+  font-family: Inter
+  font-size: 12px
+  line-height: 170%
+  min-height: 78px
+  max-height: 254px
+  resize: none
+  &::placeholder
+    color: #9CA3AF
+    color: #4B5563
+    font-family: Inter
+    font-size: 12px
+  .controlsContainer
+    display: flex
+    align-items: center
+    justify-content: space-between
+    .genContextBtn
+      color: #F723F7
+      font-size: 12px
+      font-weight: 500
+      padding: 0
+      height: 32px
+      >svg
+        height: 10px
+        path
+          fill: #F723F7
+    .rightPart
+      display: flex
+      align-items: center
+      gap: 8px
+      .counter
+        color: #4B5563
+        font-size: 10px
+        font-weight: 500
+        align-self: flex-end
+        display: flex
+        align-items: center
+        height: 26px
+        margin-right: 4px
+      .attachBtn
+        border-radius: 7px
+        background: #030712
+      .sendBtn
+        border-radius: 7px
+        background: #F723F7
+        &:disabled
+          background: #1F2937
+          color: #374151
+          svg
+            path
+              fill: #374151
+
+.linksPrompt
+  border-radius: 7px
+  background: #111827
+  padding: 16px
+  display: flex
+  flex-direction: column
+  flex-flow: column
+  .linksContainer
+    outline: none
+    max-height: 214px
+    flex: 1 1 auto
+    display: inline-flex
+    min-height: 62px
+    flex-wrap: wrap
+    margin-bottom: 16px
+    overflow: auto
+    gap: 12px
+    .invisibleInputContainer
+      display: flex
+      height: fit-content
+      align-items: center
+      gap: 8px
+      .invisibleInput
+        border: none
+        color: #fff
+        height: 29px
+        font-family: Inter
+        font-size: 12px
+        line-height: 170%
+        width: 180px
+        transform: translateY(-4.5px)
+        outline: none
+        background: transparent
+        &::placeholder
+          color: #9CA3AF
+          color: #4B5563
+          font-family: Inter
+          font-size: 12px
+      .enterBtn
+        color: rgba(247, 35, 247, 0.75)
+        font-family: Inter
+        font-size: 10px
+        border-radius: 6px
+        background: rgba(247, 35, 247, 0.10)
+        font-weight: 700
+        height: 20px
+        width: 43px
+        padding: 0
+        display: flex
+        align-items: center
+        justify-content: center
+        display: none
+    .eachLink
+      display: flex
+      gap: 7px
+      align-items: center
+      border-radius: 6px
+      height: 29px
+      align-items: center
+      width: fit-content
+      border: 1px solid #E5E7EB
+      padding: 2.5px 8px
+      background: #F9FAFB
+      >img
+        height: 17px
+        width: 17px
+      >p
+        color: #374151
+        font-size: 14px
+        white-space: nowrap
+      >svg
+        height: 8px
+        cursor: pointer
+    .placeholder
+      color: #4B5563
+      font-size: 12px
+  .controlsContainer
+    display: flex
+    justify-content: space-between
+    align-items: center
+    .sendBtn
+      border-radius: 7px
+      background: #F723F7
+      height: 32px
+      aspect-ratio: 1/1
+      &:disabled
+        background: #1F2937
+        color: #374151
+        svg
+          path
+            fill: #374151
+.imagePromptForm
+  min-height: 142px
+  border-radius: 7px
+  background: #111827
+  padding: 16px
+  display: flex
+  flex-direction: column
+  flex-flow: column
+  transition: border-color 0.2s ease
+
+  .imagesContainer
+    height: 100%
+    display: grid
+    grid-template-columns: repeat(5, 66px)
+    grid-auto-rows: 66px
+    gap: 8px
+    outline: none
+    min-height: 78px
+    &:focus
+      outline: none
+    .actualImg
+      border-radius: 6px
+      width: 66px
+      height: 66px
+      background-size: cover!important
+      background-position: center!important
+      background-repeat: no-repeat!important
+      position: relative
+      &:hover
+        .removeBtn
+          opacity: 1
+      .removeBtn
+        position: absolute
+        top: 4px
+        right: 4px
+        transition: 0.23s
+        background: rgba(0, 0, 0, 0.40)
+        display: flex
+        opacity: 0
+        justify-content: center
+        align-items: center
+        border-radius: 3px
+        >svg
+          height: fit-content
+    .addAPhoto
+      cursor: pointer
+      position: relative
+      width: 100%
+      height: 100%
+      .photoInput
+        background: red
+        width: 100%
+        height: 100%
+        position: absolute
+        top: 0
+        left: 0
+        cursor: pointer
+        opacity: 0
+      .imagePlaceholderContainer
+        width: 100%
+        >p
+          color: var(--Greys-grey-600, #4B5563)
+          font-family: Inter
+          font-size: 12px
+          font-style: normal
+          font-weight: 400
+          line-height: 170%
+        .photoInput
+          height: 100%
+  .controlsContainer
+    height: 32px
+    display: flex
+    justify-content: space-between
+    .sendBtn
+      border-radius: 7px
+      background: #F723F7
+      height: 32px
+      aspect-ratio: 1/1
+      &:disabled
+        background: #1F2937
+        color: #374151
+        svg
+          path
+            fill: #374151
+
+.historyChatContainer
+  padding: 24px
+  height: calc(100% - 96px)
+  .nav
+    display: flex
+    justify-content: space-between
+    align-items: center
+    .navLeft
+      display: flex
+      align-items: center
+      cursor: pointer
+      gap: 12px
+      >svg
+        // height: 20px
+        // width: 20px
+        path
+          fill: #F9FAFB
+      >p
+        color: #F9FAFB
+        font-size: 16px
+        font-weight: 600
+    .navRight
+      cursor: pointer
+      height: 36px
+      width: 36px
+      display: flex
+      align-items: center
+      justify-content: center
+      border-radius: 6px
+      cursor: pointer
+      transform: rotate(90deg) scale(0.9)
+      // background: red
+      &:hover
+        background: #1F2937
+      svg
+        width: 16px
+        path
+          fill: #D1D5DB
+  .searchInput
+    position: relative
+    margin-top: 20px
+    .cross
+      position: absolute
+      transform: translate(-50%, -50%)
+      left: 20px
+      top: 18px
+      height: 10px
+      cursor: pointer
+      path
+        stroke: #9CA3AF
+    .zoomItem
+      height: 15px
+      position: absolute
+      transform: translate(-50%, -50%)
+      left: 20px
+      top: 18px
+      stroke: #9CA3AF
+
+    >input
+      border: none
+      border-radius: 6px
+      background: #111827
+      outline: none
+      padding-left: 40px
+      font-size: 13px
+      font-weight: 400
+      line-height: 160%
+      color: #fff
+      &::placeholder
+        color: #9CA3AF
+  .loadingContainer
+    display: flex
+    justify-content: center
+    align-items: center
+    margin-top: 48px
+  .noChatHistory
+    display: flex
+    margin-top: 48px
+    flex-direction: column
+    align-items: center
+    justify-content: center
+    gap: 12px
+    >h1
+      color: #F9FAFB
+      font-size: 16px
+      font-weight: 600
+    >p
+      color: #9CA3AF
+      font-size: 12px
+      font-weight: 400
+
+    >button
+      background: #F723F7
+      border-radius: 6px
+      padding: 8px 12px
+      color: #fff
+      font-size: 12px
+      font-weight: 600
+      margin-top: 6px
+      gap: 0!important
+  .chatHistoryList
+    overflow: auto
+    display: flex
+    flex-direction: column
+    gap: 12px
+    height: 100%
+    margin-top: 24px
+    .youReachedTheEnd
+      color: #9CA3AF
+      text-align: center
+      margin: 20px 0
+      font-size: 12px
+  .chatHistoryItem
+    display: flex
+    flex-direction: column
+    // gap: 12px
+    border-radius: 6px
+    position: relative
+    padding: 16px
+    transition: 0.2s
+    cursor: pointer
+    &:hover
+      background: #111827
+    .top
+      display: flex
+      justify-content: space-between
+      align-items: center
+      >h2
+        color: #F9FAFB
+        font-size: 14px
+        font-weight: 600
+        line-height: 28px
+        letter-spacing: -0.07px
+        word-wrap: break-word
+        white-space: pre-wrap
+        width: calc(100% - 35px)
+        margin: 0
+      .editingContainer
+        width: 100%
+        margin-right: 8px
+        .editingInput
+          width: 100%
+          background: #1F2937
+          border: 1px solid #374151
+          border-radius: 4px
+          padding: 6px 10px
+          color: #F9FAFB
+          font-size: 14px
+          font-weight: 600
+          margin-bottom: 8px
+          &:focus
+            outline: none
+            border-color: #F723F7
+      .menu
+        cursor: pointer
+        height: 36px
+        width: 36px
+        display: flex
+        align-items: center
+        justify-content: center
+        border-radius: 6px
+        cursor: pointer
+        transform: rotate(90deg) scale(0.9)
+        &:hover
+          background: #1F2937
+        >svg
+          width: 16px
+          path
+            fill: #D1D5DB
+
+      .checkboxMenu
+        cursor: pointer
+        height: 36px
+        width: 36px
+        display: flex
+        align-items: center
+        justify-content: center
+        border-radius: 6px
+        cursor: pointer
+        &:hover
+          background: #1F2937
+    >p
+      color: #9CA3AF
+      font-size: 12px
+      font-weight: 400
+      line-height: 24px
+      letter-spacing: -0.06px
+      word-wrap: break-word
+      white-space: pre-wrap
+      width: calc(100% - 35px)
+    .description
+      color: #9CA3AF
+      font-size: 12px
+      font-weight: 400
+      line-height: 24px
+      letter-spacing: -0.06px
+      word-wrap: break-word
+      white-space: pre-wrap
+      width: calc(100% - 35px)
+    .editingContainer
+      width: 100%
+      margin-top: 8px
+      .editingTextarea
+        width: 100%
+        min-height: 60px
+        background: #1F2937
+        border: 1px solid #374151
+        border-radius: 4px
+        padding: 8px 10px
+        color: #F9FAFB
+        font-size: 12px
+        font-weight: 400
+        resize: vertical
+        margin-bottom: 8px
+        &:focus
+          outline: none
+          border-color: #F723F7
+      .editingActions
+        display: flex
+        align-items: center
+        gap: 8px
+        .saveButton, .cancelButton
+          padding: 4px 10px
+          border-radius: 4px
+          font-size: 12px
+          font-weight: 500
+          cursor: pointer
+        .saveButton
+          background: #F723F7
+          color: #FFFFFF
+          &:hover
+            background: #F953F9
+        .cancelButton
+          background: #1F2937
+          color: #D1D5DB
+          &:hover
+            background: #374151
+        .editingHint
+          margin-left: auto
+          color: #6B7280
+          font-size: 10px
+    .bottom
+      margin-top: 16px
+      display: flex
+      flex-wrap: wrap
+      align-items: center
+      gap: 8px
+      .status
+        color: #F9FAFB
+        font-size: 12px
+        height: 24px
+        display: flex
+        align-items: center
+        justify-content: center
+        border-radius: 6px
+        text-transform: capitalize
+        padding: 0 12px
+        font-weight: 600
+        display: flex
+        gap: 5px
+        >span
+          height: 20px
+          font-size: 10px
+          font-weight: 600
+          border-radius: 12px
+          padding: 2px 6px
+          display: flex
+          justify-content: center
+          align-items: center
+      .draftStatus
+        background: #1E293B
+        color: #64748B
+        >span
+          color: #1E293B
+          background: #64748B
+      .scheduledStatus
+        color: #0D99FF
+        background: #11355A
+        >span
+          color: #11355A
+          background: #0D99FF
+      .failedStatus
+        background: #440C0B
+        color: #DD3937
+        >span
+          color: #440C0B
+          background: #DD3937
+      .postedStatus
+        background: #042F1A
+        color: #14AE5C
+        >span
+          color: #042F1A
+          background: #14AE5C
+  .campaignContainer
+    display: flex
+    align-items: center
+    gap: 6px
+    height: 24px
+    border-radius: 1000px
+    border: 1px solid #1F2937
+    width: fit-content
+    margin-top: 14px
+    padding: 0 12px
+    .campaignDot
+      width: 8px
+      height: 8px
+      border-radius: 50%
+    .campaignName
+      color: #F9FAFB
+      font-size: 12px
+      font-weight: 500
+      .tags
+        display: flex
+        gap: 8px
+        align-items: center
+        flex-wrap: wrap
+        >p
+          color: #9CA3AF
+          font-size: 12px
+          font-weight: 400
+
+.moreActions
+  background: #030712
+  border-radius: 6px
+  // box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  padding: 5px
+  border-radius: 6px
+  border: 1px solid #1F2937
+  min-width: 150px
+  .eachAction
+    display: flex
+    align-items: center
+    justify-content: space-between
+    cursor: pointer
+    font-size: 12px
+    font-weight: 500
+    padding: 6px 0
+    padding-left: 12px
+    padding-right: 8px
+    text-transform: capitalize
+    border-radius: 5px
+    cursor: pointer
+    color: #F9FAFB
+    .shortCut
+      color: #747a86
+    &:hover
+      background: #1F2937
+  .deleteAction
+    color: #E23636
+    &:hover
+      background: rgba(226, 54, 54, 0.15)
+  .disabledState
+    opacity: 0.6
+    pointer-events: none
+
+.manageActions
+  display: flex
+  gap: 8px
+  align-items: center
+  height: 36px
+  .cancelButton
+    background: #111827
+    color: #F9FAFB
+    font-size: 12px
+    font-weight: 500
+    padding: 6px 12px
+    border-radius: 6px
+    cursor: pointer
+    height: 100%
+    &:hover
+      background: #1F2937
+  .deleteButton
+    border-radius: 6px
+    background: #440C0B
+    color: #DD3937
+    font-size: 12px
+    font-weight: 500
+    padding: 6px 12px
+    height: 100%
+    cursor: pointer
+    transition: 0.1s
+    &:hover
+      background: #52100f
+  .disabledButton
+    opacity: 0.9
+    pointer-events: none
+
+.manageHeader
+  display: flex
+  justify-content: space-between
+  align-items: center
+  margin-bottom: 16px
+  padding: 8px 12px
+  background: #111827
+  border-radius: 6px
+  .manageInfo
+    color: #F9FAFB
+    font-size: 14px
+    font-weight: 500
+
+.chatCheckbox
+  border-color: #4B5563
+  width: 20px
+  height: 20px
+  border-radius: 2px
+  border-width: 2px
+  transform: none !important
+  &:hover
+    border-color: #F723F7
+  &[data-state="checked"]
+    background-color: #F723F7
+    border-color: #F723F7
+  // Override any parent transforms
+  & > *
+    transform: none !important
+
+.selectedChatItem
+  background: #111827 !important
+.title[contenteditable],
+.description[contenteditable]
+  outline: 1px solid #4B5563
+  padding: 4px 8px
+  border-radius: 4px
+
+  &:focus
+    outline: 1px solid #6B7280
+
+.skeleton
+  height: 16px
+  border-radius: 3px
+  width: 100%
+  margin-top: 7px
+
+.attachedFilePreview
+  height: 40px
+  width: 40px
+  object-fit: cover
+  border-radius: 4px
+
+.messagesContainer
+  display: flex
+  flex-direction: column
+  gap: 12px
+  overflow: hidden
+  .returnToPost
+    border-radius: 7px
+    background: #F723F7
+    display: flex
+    cursor: pointer
+    color: #fff
+    margin-left: 44px
+    min-height: 24px
+    align-items: center
+    padding-right: 14px
+    padding-left: 8px // paddingRight - 6px
+    gap: 4px
+    width: fit-content
+    animation: fade 0.5s ease-in-out
+    >svg
+      transform: rotate(90deg)
+      path
+        stroke: #fff
+    >p
+      color: #fff
+      text-align: center
+      font-size: 12px
+      font-weight: 600
+
+  .messagesLoadingContainer
+    display: flex
+    justify-content: center
+    height: 100%
+    align-items: center
+    >svg
+      zoom: 1.4
+  .parentMessage
+    align-self: flex-end
+    .message
+      padding: 10px 16px
+      background: #111827
+      color: #F9FAFB
+      width: fit-content
+      max-width: 315px
+      border-radius: 12px
+      font-size: 14px
+      font-weight: 500
+      line-height: 170%
+      letter-spacing: 0.14px
+      transform: scale(0.8)
+      opacity: 0
+      animation: messageAnimation 0.3s ease-out forwards
+      >p
+        word-wrap: break-word
+        white-space: pre-wrap
+    .attachedImage
+      border-radius: 10px
+      width: 200px
+      height: 100px
+      background-size: cover
+      background-position: center
+      background-repeat: no-repeat
+      margin-bottom: 8px
+  .systemMessage
+    display: flex
+    gap: 16px
+    align-self: flex-start
+    .kleoAiAvatar
+      height: 28px
+      width: 28px
+      display: flex
+      align-items: center
+      justify-content: center
+      border-radius: 50%
+      border: 1px solid #D9D9D9
+      background: #030712
+      align-self: flex-start
+    .loadingSvgContainer
+      svg
+        height: 28px!important
+    .message
+      background: none
+      padding: 0
+      animation: messageAnimation 0.3s ease-out forwards
+  .errorMessage
+    color: #E23636
+  .attachedFilesContainer
+    display: flex
+    flex-direction: column
+    align-items: flex-end
+.chatContrlsParent
+  display: flex
+  align-items: center
+  gap: 4px
+  >div
+    height: 32px
+    display: flex
+    align-items: center
+    justify-content: center
+    border-radius: 6px
+    cursor: pointer
+    transition: 0.2s
+    .actualBtn
+      width: 32px
+      overflow: hidden
+      justify-content: start
+      padding-left: 6px
+      padding-right: 12px
+      color: #F9FAFB
+      font-family: Inter
+      gap: 6px
+      font-size: 10px
+      font-weight: 500
+      transition: 0.3s
+      svg
+        min-width: 20px
+        path
+          fill: #9CA3AF
+    .attachBtn
+      position: relative
+      input
+        position: absolute
+        bottom: 0
+        left: 0
+        width: 55px
+        height: 55px
+        opacity: 0
+        cursor: pointer
+    .brandVoiceBtn
+      font-size: 14px
+    .postLengthBtn
+      text-transform: capitalize!important
+      &:hover
+        width: 87.32px
+    .emojiUsageBtn
+      text-transform: capitalize!important
+      &:hover
+        width: 82.6px
+    .mediaGalleryBtn
+      &:hover
+        width: 120px
+    .controlsTooltip
+      background: #9CA3AF!important
+    &:hover
+      background: #1F2937
+
+.brandVoiceTrigger
+  width: fit-content
+  p
+    display: flex
+    align-items: center
+    gap: 11px
+    padding: 0 10px
+    font-size: 12px
+    // width: fit-content
+
+.mediaGalleryTrigger
+  width: fit-content
+  height: 32px
+  width: 32px
+  display: flex
+  align-items: center
+  justify-content: center
+  border-radius: 6px
+  cursor: pointer
+  transition: 0.2s
+  &:hover
+    background: #1F2937
+
+// ===== MEDIA GALLERY DROPDOWN - CLEAN UI MATCH =====
+
+.mediaGalleryDropdown
+  min-width: 240px !important
+  padding: 0 !important
+  background: #030712 !important
+  border: 1px solid #111827 !important
+  border-radius: 6px !important
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.09) !important
+  overflow: hidden !important
+
+// ===== MAIN DROPDOWN CONTENT =====
+.dropdownMainContent
+  padding: 0 !important
+
+// ===== SECTION STYLES =====
+.qualitySection, .designStyleSection, .stylesSection
+  padding: 16px 20px !important
+  border-bottom: 1px solid #111827 !important
+  
+  &:last-child
+    border-bottom: none !important
+    
+  .sectionHeader
+    margin-bottom: 12px !important
+    
+    .sectionTitle
+      color: #FFFFFF !important
+      font-size: 14px !important
+      font-weight: 600 !important
+      margin: 0 !important
+
+// ===== QUALITY TABS =====
+.qualityTabs
+  display: flex !important
+  background: #111827 !important
+  border-radius: 6px !important
+  padding: 3px !important
+  margin-bottom: 10px !important
+  
+  .qualityTab
+    flex: 1 !important
+    padding: 8px 12px !important
+    border: none !important
+    background: transparent !important
+    color: #4B5563 !important
+    font-size: 13px !important
+    font-weight: 500 !important
+    border-radius: 4px !important
+    cursor: pointer !important
+    transition: all 0.2s ease !important
+    
+    &:hover
+      color: #9CA3AF !important
+      
+  .activeQualityTab
+    background: #030712 !important
+    color: #FFFFFF !important
+    font-weight: 600 !important
+    
+.qualityTokens
+  color: #6B7280 !important
+  font-size: 12px !important
+  text-align: left !important
+  margin-top: 6px !important
+
+// ===== DESIGN STYLE DROPDOWN =====
+.designStyleDropdown
+  display: flex !important
+  align-items: center !important
+  justify-content: space-between !important
+  padding: 10px 12px !important
+  background: transparent !important
+  border: none !important
+  border-radius: 6px !important
+  cursor: pointer !important
+  transition: all 0.2s ease !important
+  
+  &:hover
+    background: #111827 !important
+    
+  .designStyleContent
+    display: flex !important
+    align-items: center !important
+    gap: 8px !important
+    
+    .designStyleIcon
+      font-size: 14px !important
+      
+    .designStyleText
+      color: #FFFFFF !important
+      font-size: 13px !important
+      font-weight: 500 !important
+      
+  .arrowIcon
+    width: 12px !important
+    height: 12px !important
+    transition: transform 0.2s ease !important
+    
+    path
+      fill: #6B7280 !important
+      
+  .arrowIconRotated
+    transform: rotate(90deg) !important
+
+// ===== DESIGN STYLE SUBMENU =====
+.designStyleSubmenu
+  min-width: 180px !important
+  background: #030712 !important
+  border: 1px solid #111827 !important
+  border-radius: 6px !important
+  padding: 6px !important
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.09) !important
+  
+  .designStyleOption
+    display: flex !important
+    align-items: center !important
+    justify-content: space-between !important
+    padding: 10px 14px !important
+    border-radius: 6px !important
+    cursor: pointer !important
+    transition: all 0.2s ease !important
+    color: #FFFFFF !important
+    border: none !important
+    background: transparent !important
+    width: 100% !important
+    text-align: left !important
+    
+    &:hover
+      background: #111827 !important
+      
+    .designStyleOptionContent
+      display: flex !important
+      align-items: center !important
+      gap: 10px !important
+      
+      .designStyleOptionIcon
+        font-size: 16px !important
+        
+      .designStyleOptionLabel
+        font-size: 13px !important
+        font-weight: 500 !important
+        
+  .activeDesignStyleOption
+    background: #111827 !important
+    
+    .designStyleOptionLabel
+      font-weight: 600 !important
+      
+  .designStyleCheckIcon
+    width: 16px !important
+    height: 16px !important
+    
+    path
+      fill: #FFFFFF !important
+
+
+// ===== STYLES LIST =====
+.stylesList
+  display: flex !important
+  flex-direction: column !important
+  gap: 4px !important
+  
+  .createStyleItem
+    display: flex !important
+    align-items: center !important
+    padding: 10px 12px !important
+    background: transparent !important
+    border-radius: 6px !important
+    cursor: pointer !important
+    transition: all 0.2s ease !important
+    
+    &:hover
+      background: #111827 !important
+      
+    .styleItemContent
+      display: flex !important
+      align-items: center !important
+      gap: 8px !important
+      
+      .styleItemIcon
+        font-size: 14px !important
+        
+      .styleItemText
+        color: #F723F7 !important
+        font-size: 13px !important
+        font-weight: 500 !important
+        
+  .styleItem
+    display: flex !important
+    align-items: center !important
+    justify-content: space-between !important
+    padding: 10px 12px !important
+    background: transparent !important
+    border-radius: 6px !important
+    cursor: pointer !important
+    transition: all 0.2s ease !important
+    
+    &:hover
+      background: #111827 !important
+      
+    .styleItemContent
+      display: flex !important
+      align-items: center !important
+      gap: 8px !important
+      
+      .styleItemIcon
+        font-size: 14px !important
+        
+      .styleItemText
+        color: #FFFFFF !important
+        font-size: 13px !important
+        font-weight: 500 !important
+        
+  .activeStyleItem
+    background: #111827 !important
+    
+    .styleItemText
+      font-weight: 600 !important
+      
+  .styleCheckIcon
+    width: 14px !important
+    height: 14px !important
+    
+    path
+      fill: #FFFFFF !important
+
+// ===== LEGACY STYLES (DEPRECATED) =====
+.createStyleItem
+  color: #D946EF !important
+  
+.checkIcon
+  width: 16px
+  height: 16px
+  
+  path
+    fill: #00AEEF !important
+
+.attachedFile
+  display: flex
+  align-items: center
+  gap: 13px
+  margin-bottom: 8px
+  height: 48px
+  border-radius: 6px
+  background: #030712
+  width: fit-content
+  padding: 8px
+  .attachedFileIcon
+    height: 32px
+    width: 32px
+  .attachedFileText
+    display: flex
+    flex-direction: column
+    min-width: 135px
+    .attachedFileName
+      color: #F9FAFB
+      font-size: 10px
+      font-weight: 500
+      line-height: 160%
+    .attachedFiletype
+      color: #9CA3AF
+      font-size: 10px
+      text-transform: uppercase
+      font-weight: 300
+      line-height: 160%
+  .attachedFileRemoveIcon
+    height: 12px
+    width: 12px
+    align-self: flex-start
+    cursor: pointer

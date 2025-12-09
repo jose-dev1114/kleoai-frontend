@@ -1,0 +1,14 @@
+.overlayModal {
+    left: 0;
+    top: 0;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    justify-content: center;
+    z-index: 9999;
+    width: 100%;
+    background-color: rgba(#030712, 0.7);
+    animation: fade 0.25s cubic-bezier(0.47, 0, 0.745, 0.715);
+ 
+  }

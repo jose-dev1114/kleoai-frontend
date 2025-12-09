@@ -1,0 +1,98 @@
+.successMessage {
+  width: 504px;
+  height: 480px;
+  border-radius: var(--Radius, 6px);
+  background: var(--Greys-grey-50, #f9fafb);
+}
+
+.successMessageContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  height: 100%;
+  gap: 73px;
+  padding-top: 111px;
+  padding-bottom: 48px;
+}
+
+.successMessageIconText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.successMessageMessage {
+  color: var(--Greys-grey-800, #1f2937);
+  text-align: center;
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 160%;
+}
+
+.successMessageDescription {
+  color: var(--Greys-grey-500, #6b7280);
+  text-align: center;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 180%;
+  letter-spacing: -0.154px;
+  width: 60%;
+}
+
+.successMessageButtons {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.successMessageButton {
+  padding: 8px 16px;
+  height: 40px;
+  width: 144px;
+  border-radius: 6px;
+}
+
+.successMessageButtonPrimary {
+  background: var(--Primary, #f723f7);
+  color: white;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.textWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.useBrandVoiceBtn {
+  background: #f723f7;
+  color: var(--Greys-grey-50, #f9fafb);
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  &:hover {
+    background: #dc1dd8 !important;
+  }
+}
+.cancelButton {
+  background-color: #fff;
+  border-radius: 6px;
+  border: 1px solid var(--Greys-grey-200, #e5e7eb);
+  color: var(--Greys-grey-700, #374151);
+  justify-content: center;
+}

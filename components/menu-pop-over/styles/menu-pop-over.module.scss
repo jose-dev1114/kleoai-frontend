@@ -1,0 +1,52 @@
+.popovercontent {
+    width: 119px;
+    border-radius: 6px;
+    padding: 5px;
+    border: 1px solid var(--Greys-grey-200, #e5e7eb);
+    display: flex;
+    flex-direction: column;
+    /* shadow */
+    box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09);
+  
+    button {
+      width: 100%;
+      padding: 4px 8px 4px 7px;
+      color: var(--Greys-grey-700, #374151);
+      font-family: Inter;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      text-align: left;
+      line-height: 20px;  
+      border-radius: 6px;
+      transition: background 0.25s ease-in-out;
+      &:hover {
+        background: #F3F4F6;
+      }
+      &:nth-child(2) {
+        color: #e23636;
+        &:hover {
+          background: #FEF2F2;
+        }
+      }
+    }
+    .openpopup {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 6px;
+      width: 32px;
+      height: 32px;
+      transition: border 0.25s ease-in-out, background 0.25s ease-in-out;
+      &:hover,
+      &[data-state="open"] {
+        border: 1px solid #e5e7eb;
+        background: var(--Greys-grey-50, #f9fafb);
+      }
+      svg {
+        width: 10px;
+        height: 10px;
+        transform: rotate(90deg);
+      }
+    }
+  }

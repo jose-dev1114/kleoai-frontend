@@ -1,0 +1,114 @@
+$primary-color: #ffffff;
+$active-color: #f0f0f0;
+$border-color: #d3d3d3;
+$disabled-color: #e0e0e0;
+
+.brandAnalyzer {
+  width: 504px;
+  background: $primary-color;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+
+  .title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+  }
+
+  .tabs {
+    display: flex;
+    margin-bottom: 16px;
+
+    .tab {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 49px;
+      background: $primary-color;
+      border: 1px solid $border-color;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.3s;
+
+      &:not(:last-child) {
+        margin-right: 8px;
+      }
+
+      &:hover {
+        background: $active-color;
+      }
+
+      &.active {
+        background: $active-color;
+        border-color: #888;
+      }
+
+      .icon {
+        margin-right: 8px;
+      }
+    }
+  }
+
+  .content {
+    .input,
+    .textarea {
+      width: 100%;
+      border: 1px solid $border-color;
+      border-radius: 6px;
+      padding: 8px;
+      font-size: 14px;
+    }
+
+    .textarea {
+      height: 80px;
+      resize: none;
+    }
+
+    .upload {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .fileInput {
+        border: 1px solid $border-color;
+        border-radius: 6px;
+        padding: 8px;
+        width: 100%;
+      }
+    }
+  }
+
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+
+    .cancelButton {
+      background: none;
+      border: none;
+      color: #333;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .analyzeButton {
+      background: $disabled-color;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 16px;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: not-allowed;
+
+      &:not(:disabled) {
+        background: #007bff;
+        cursor: pointer;
+      }
+    }
+  }
+}

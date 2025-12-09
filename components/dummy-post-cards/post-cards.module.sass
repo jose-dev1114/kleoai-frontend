@@ -1,0 +1,659 @@
+@import '../../styles/_sassVariables'
+
+.postCard
+  background: #fff
+  width: 410px
+  border-radius: 10px
+  padding: 17px
+  padding-top: 0
+  height: fit-content
+  box-sizing: border-box
+.pinterestPost
+  .platformType
+    display: flex
+    gap: 4px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 11px
+      color: #CB1F27
+    >svg
+      height: 13px
+  .postImage
+    margin-top: 11px
+    margin-bottom: 18px
+    >img
+      border-radius: 10px
+  .flex
+    display: flex
+    justify-content: space-between
+    align-items: center
+    .posterMan
+      display: flex
+      gap: 10px
+      >img
+        height: 37px
+        border-radius: 50%
+      .nameAndUsername
+        display: flex
+        flex-direction: column
+        justify-content: center
+        gap: 4px
+        >h4
+          font-size: 12px
+          font-weight: 500
+          color: #3F4147
+        >p
+          font-weight: 300
+          color: rgb(79, 82, 93)
+          opacity: 0.6
+          font-size: 12px
+    .followButton
+      border-radius: 33px
+      background: #E9E9E9
+      font-size: 12px
+      color: #000
+      font-weight: 400
+      padding: 12px 15px
+  .postContent
+    margin-top: 18px
+    h1
+      color: #474A51
+      font-size: 15px
+      font-weight: 500
+    p
+      margin-top: 7px
+      color: #474A51
+      font-size: 10px
+      opacity: 0.8
+      line-height: 15px
+  .postActions
+    display: flex
+    justify-content: space-between
+    align-items: center
+    margin-top: 18px
+    >svg
+      height: 22px
+    .saveBtn
+      border-radius: 33px
+      background: #C2342C
+      font-size: 12px
+      color: #fff
+      font-weight: 400
+      padding: 11px 17px
+.threads
+  margin-top: 16px
+  display: flex
+  flex-direction: column
+  gap: 18px
+.twitterStatus
+  display: flex
+  gap: 10px
+  >img
+    height: 28px
+  .rightContent
+    display: flex
+    flex-direction: column
+    .horizontalPosterMan
+      display: flex
+      gap: 10px
+      >h4
+        font-size: 11px
+        font-weight: 500
+        color: #1A1B1F
+      >p
+        font-weight: 300
+        color: #3F4147
+        opacity: 0.6
+        font-size: 12px
+    .postContentThread
+      color: #474A51
+      font-size: 11px
+      line-height: 17px
+      margin-top: 2px
+      margin-bottom: 5px
+    .postActionsThread
+      display: flex
+      padding: 9px 0px
+      margin-top: 4px
+      justify-content: space-between
+      >span
+        display: flex
+        gap: 9px
+      svg
+        height: 13px
+.twitterPost
+  max-height: 463px
+  overflow-y: auto
+  border-radius: 8px
+  &::-webkit-scrollbar
+    width: 4px
+    height: 8px
+    border-radius: 50%
+  &::-webkit-scrollbar-thumb
+    background-color: rgb(26, 37, 52, 0.3)
+  .platformType
+    display: flex
+    gap: 4px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 11px
+      color: #000
+    >svg
+      height: 12px
+  .posterMan
+    display: flex
+    gap: 6px
+    >img
+      height: 28px
+    .nameAndUsername
+      display: flex
+      flex-direction: column
+      justify-content: center
+      gap: 1px
+      >h4
+        font-size: 11px
+        font-weight: 500
+        color: #1A1B1F
+      >p
+        font-weight: 300
+        color: $textDark
+        opacity: 0.6
+        font-size: 10px
+  .postContent
+    margin-top: 9px
+    color: #474A51
+    font-size: 11px
+    line-height: 17px
+  .postImage
+    margin-top: 10px
+    >img
+      // height: 200px
+      border-radius: 10px
+  .postDate
+    color: #606370
+    font-size: 10px
+    margin: 14px 0
+    font-weight: 300
+  .postActions
+    display: flex
+    padding: 10px 7px
+    justify-content: space-between
+    border-top: 1px solid #EEEEEE
+    border-bottom: 1px solid #EEEEEE
+    >svg
+      height: 15px
+
+.linkedInPost
+  .platformType
+    display: flex
+    gap: 4px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 10px
+      color: #0076B2
+    >svg
+      height: 12px
+  .posterManRow
+    display: flex
+    justify-content: space-between
+    align-items: center
+    .followBtn
+      font-size: 12px
+      color: #0076B2
+      font-weight: 500
+      display: flex
+      align-items: center
+      gap: 7px
+      font-family: 'Inter'
+      span
+        display: block
+        >svg
+          width: 12px
+    .posterMan
+      display: flex
+      gap: 6px
+      >img
+        height: 38px
+      .nameAndUsername
+        display: flex
+        flex-direction: column
+        justify-content: center
+        gap: 1px
+        >h4
+          font-size: 11px
+          font-weight: 500
+          color: #1A1B1F
+        >p
+          font-weight: 300
+          color: $textDark
+          opacity: 0.6
+          font-size: 10px
+
+  .postContent
+    margin-top: 9px
+    color: #3F4147
+    font-size: 11px
+    line-height: 17px
+  .postImage
+    margin-top: 10px
+    >img
+      height: 213px
+      border-radius: 10px
+  .reactions
+    display: flex
+    align-items: center
+    justify-content: space-between
+    margin-top: 11px
+    margin-bottom: 7px
+
+    svg
+      height: 15px
+    p
+      font-size: 10px
+      color: #606370
+  .postActions
+    display: flex
+    padding: 10px 7px
+    justify-content: space-between
+    border-top: 1px solid #EEEEEE
+    >div
+      display: flex
+      align-items: center
+      gap: 5px
+      >p
+        font-size: 10px
+        color: #474A51
+      >svg
+        height: 13px
+
+.googleBusinessPost
+  .platformType
+    display: flex
+    gap: 4px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 10px
+      color: #3F4147
+    >svg
+      height: 12px
+  .posterManRow
+    display: flex
+    align-items: center
+    justify-content: space-between
+    .posterMan
+      display: flex
+      gap: 6px
+      >img
+        height: 28px
+      .nameAndUsername
+        display: flex
+        flex-direction: column
+        justify-content: center
+        gap: 2px
+        >h4
+          font-size: 11px
+          font-weight: 500
+          color: #3F4147
+        >p
+          font-weight: 300
+          color: $textDark
+          opacity: 0.6
+          font-size: 10px
+    >svg
+      transform: rotate(90deg)
+      width: 12px
+  .postContent
+    margin-top: 9px
+    color: #474A51
+    font-size: 11px
+    line-height: 17px
+  .postImage
+    margin-top: 10px
+    >img
+  .shareContainer
+    display: flex
+    justify-content: flex-end
+    align-items: center
+    margin-top: 16px
+    svg
+      height: 18px
+
+.instaPost
+  .platformType
+    display: flex
+    gap: 4px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 10px
+      color: #CB1F27
+    >svg
+      height: 12px
+  .posterManRow
+    display: flex
+    align-items: center
+    justify-content: space-between
+    .posterMan
+      display: flex
+      gap: 6px
+      >img
+        height: 28px
+      .nameAndUsername
+        display: flex
+        flex-direction: column
+        justify-content: center
+        gap: 2px
+        >h4
+          font-size: 11px
+          font-weight: 500
+          color: #3F4147
+          span
+            font-weight: 300
+            color: $textDark
+            opacity: 0.6
+            font-size: 10px
+    >svg
+      width: 12px
+  .postImage
+    margin-top: 10px
+    >img
+      border-radius: 2px
+  .actions
+    display: flex
+    align-items: center
+    justify-content: space-between
+    margin-top: 12px
+    gap: 14px
+    .leftActions
+      display: flex
+      align-items: center
+      gap: 1em
+      >svg
+        height: 15px
+    .rightActions
+      >svg
+        height: 15px
+  >b
+    color: #3F4147
+    font-weight: 500
+    font-size: 10px
+    display: block
+    margin-top: 10px
+  .captions
+    margin-top: 9px
+    color: #4F525D
+    font-size: 11px
+    line-height: 17px
+    label
+      color: #3F4147
+      font-weight: 500
+      margin-right: 10px
+
+  .commentSection
+    display: flex
+    justify-content: space-between
+    align-items: center
+    margin-top: 10px
+    margin-top: 10px
+    >p
+      color: rgba(79, 82, 93, 0.50)
+      font-size: 11px
+    >svg
+      height: 15px
+
+.fbPost
+  .platformType
+    display: flex
+    gap: 6px
+    align-items: center
+    >p
+      font-weight: 500
+      font-size: 10px
+      color: #4764F6
+    >svg
+      height: 11px
+  .posterManRow
+    display: flex
+    justify-content: space-between
+    align-items: center
+    .posterMan
+      display: flex
+      gap: 6px
+      >img
+        height: 28px
+      .nameAndUsername
+        display: flex
+        flex-direction: column
+        justify-content: center
+        gap: 2px
+        >h4
+          font-size: 11px
+          font-weight: 500
+          color: #3F4147
+          .followBtn
+            color: #4764F6
+          .dot
+            color: #4F525D
+            margin: 0 2px
+            display: inline-block
+        >p
+          font-weight: 300
+          color: $textDark
+          font-size: 8px
+    .leftPart
+      display: flex
+      align-items: center
+      gap: 12px
+      .fbIcon
+        width: 10px
+      .threeDotsSvg
+        width: 15px
+  .postContent
+    margin-top: 9px
+    color: #3F4147
+    font-size: 11px
+    line-height: 17px
+  .postImage
+    margin-top: 10px
+    >img
+      // height: 200px
+      // border-radius: 10px
+  .reactions
+    display: flex
+    align-items: center
+    justify-content: space-between
+    margin-top: 11px
+    margin-bottom: 7px
+    .commmentsAndShares
+      display: flex
+      gap: 10px
+      align-items: center
+      p
+        font-size: 10px
+        color: #606370
+        opacity: 0.8
+
+    svg
+      height: 15px
+  .postActions
+    display: flex
+    padding: 10px 0px
+    padding-top: 15px
+    padding-bottom: 5px
+    justify-content: space-between
+    border-top: 1px solid #EEEEEE
+    >div
+      display: flex
+      align-items: center
+      gap: 5px
+      >p
+        font-size: 10px
+        color: #474A51
+      >svg
+        height: 13px
+
+.postImage
+  position: relative // Ensure that the arrows are positioned relative to the Swiper
+
+.custom-prev,
+.custom-next
+  position: absolute
+  top: 50%
+  transform: translateY(-50%) // Center vertically
+  z-index: 10 // Ensure the arrows are above the Swiper content
+  cursor: pointer
+  width: 30px // Set arrow width
+  height: 30px // Set arrow height
+  background: none // Remove any background
+  border: none
+  display: flex
+  align-items: center
+  justify-content: center
+  padding: 5px
+
+.custom-prev
+  left: 10px // Position the left arrow on the left side
+
+.custom-next
+  right: 10px // Position the right arrow on the right side
+
+.custom-prev svg,
+.custom-next svg
+  width: 100% // Make sure the icon fits the container
+  height: 100%
+
+.leftArrow
+  transform: rotate(180deg) // Rotate the left arrow icon
+
+.hidden
+  display: none // Hide the arrow when not clickable
+.imgSplit
+  display: grid
+  width: 100%
+  background-size: cover
+  background-position: center
+  border-radius: 8px
+  overflow: hidden
+  gap: 2px
+  background-color: white // For the gap color to be visible
+
+  &.img1
+    .imgPart
+      width: 100%
+      height: 100%
+
+  &.img2
+    grid-template-columns: calc(50% - 1px) calc(50% - 1px)
+    .imgPart
+      height: 100%
+
+  &.img3
+    grid-template-rows: calc(50% - 1px) calc(50% - 1px)
+    grid-template-columns: calc(50% - 1px) calc(50% - 1px)
+
+    .part1, .part2
+      grid-row: 1
+      grid-column: span 1
+      height: 100%
+
+    .part1
+      grid-column: 1
+
+    .part2
+      grid-column: 2
+
+    .part3
+      grid-row: 2
+      grid-column: 1 / -1
+      height: 100%
+
+  &.img4
+    grid-template-columns: calc(50% - 1px) calc(50% - 1px)
+    grid-template-rows: calc(50% - 1px) calc(50% - 1px)
+
+    .imgPart
+      height: 100%
+
+  .imgPart
+    background-size: cover
+    background-position: center
+.imgGrid
+  display: grid
+  width: 100%
+  height: 300px
+  background-color: white
+  overflow: hidden
+  border-radius: 10px
+  gap: 2px // Adding a 2px white gap between all images
+
+  .imgPart
+    background-size: cover
+    background-position: center
+    position: relative
+    border-radius: 5px
+    overflow: hidden
+
+  // Single image - takes full width and height
+  &.img1
+    .imgPart
+      grid-column: 1 / -1
+      grid-row: 1 / -1
+      width: 100%
+      height: 100%
+
+  // Two images - split 50/50 horizontally
+  &.img2
+    grid-template-columns: 50% 50%
+    .imgPart
+      height: 100%
+
+  // Three images - first takes 50% width, second two split the right half vertically
+  &.img3
+    grid-template-columns: 50% 50%
+    grid-template-rows: 50% 50%
+
+    .imgPart
+      &:nth-child(1)
+        grid-row: 1 / span 2
+        height: 100%
+        width: 100%
+
+      &:nth-child(2), &:nth-child(3)
+        grid-row: span 1
+        width: 100%
+        height: 100%
+
+  // Four images or more - split into grid of 4
+  &.img4, &.img4plus
+    grid-template-columns: 50% 50%
+    grid-template-rows: 33.33% 33.33% 33.33%
+    .imgPart
+      &:nth-child(1)
+        grid-row: 1 / span 3
+        height: 100%
+
+      &:nth-child(2), &:nth-child(3), &:nth-child(4)
+        height: 100%
+
+  .extraOverlay
+    position: relative
+
+  .extraCount
+    position: absolute
+    bottom: 0
+    right: 0
+    background-color: rgba(0, 0, 0, 0.5)
+    color: white
+    padding: 10px
+    border-radius: 0 0 10px 0
+    font-size: 20px
+    height: 100%
+    width: 100%
+    display: flex
+    justify-content: center
+    align-items: center
+    font-weight: bold

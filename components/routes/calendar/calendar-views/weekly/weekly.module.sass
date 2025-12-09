@@ -1,0 +1,88 @@
+.weeklyView
+  height: 100%
+  width: 100%
+  background: #fff
+  color: #000
+  border-radius: 10px
+  overflow: hidden
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  .dayNames
+    display: flex
+    height: 34px
+    border-bottom: 1px solid #F3F4F6
+    .eachDayName
+      width: 100%
+      display: flex
+      justify-content: center
+      align-items: center
+      border-right: 1px solid #F3F4F6
+      color: #6B7280
+      font-size: 12px
+      font-weight: 500
+  .tableContentContainer
+    height: calc( 100% - 34px )
+    overflow: auto
+    .tableContent
+      display: flex
+      .eachDayColumn
+        width: 100%
+        border-right: 1px solid #F3F4F6
+        min-width: calc(100%/7)
+        .eachHourBlock
+          position: relative
+          display: flex
+          flex-direction: column
+          height: 100px
+          border-bottom: 1px solid #F3F4F6
+          padding: 12px 8px
+          box-sizing: border-box
+          display: flex
+          flex-direction: column
+          gap: 8px
+          min-width: 100%!important
+          &:hover
+            .weeklyDaySelectContainer
+              opacity: 1!important
+          .bottomPartOfTheHourBlock
+            display: flex
+            justify-content: space-between
+            .showMoreP
+              color: #111827
+              font-size: 10px
+              font-weight: 600
+              border-radius: 6px
+              padding: 4px 8px
+              transition: 0.3s
+              cursor: pointer
+              &:hover
+                background: #F9FAFB
+          .hourLabel
+            position: absolute
+            top: 0
+            left: 0
+            transform: translateY(-50%)
+            background: #fff
+            padding: 7px 10px
+            color: #9CA3AF
+            font-size: 12px
+            font-weight: 500
+            border-radius: 0 10px 10px 0
+          .bigSelector
+            position: absolute
+            left: 0
+            right: 0
+            bottom: 0
+            top: 0
+            height: 100%
+            width: 100%
+            cursor: pointer
+            // z-index: 999
+        .checkedHourBlock
+          background: rgba(247, 35, 247, 0.05)
+        .pastHours
+          background: #F9FAFB
+          // background: #E5E7EB
+          .weeklyDaySelectContainer
+            display: none!important
+          .hourLabel
+            background: #F9FAFB

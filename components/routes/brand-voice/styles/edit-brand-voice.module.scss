@@ -1,0 +1,218 @@
+/* EditBrandVoiceModal.module.scss */
+
+// .modalContainer {
+ 
+//   }
+  
+  .title {
+    margin: 32px 0 20px;
+    color: #1f2937;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 160%;
+  }
+  
+  .inputGroup {
+    display: grid;
+    gap: 8px;
+  }
+  
+  .inputLabel {
+    color: #1f2937;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 14px;
+  }
+  
+  .inputWrapper {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .inputField {
+    width: 100%;
+    height: 36px;
+    padding: 10px; 
+    box-sizing: border-box; 
+    border-radius: var(--radius-rounded-md, 6px); 
+    background: var(--background-bg-background, #fff);
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+    color: var(--Greys-grey-500, #6b7280); 
+    font-size: 14px;
+    font-style: normal;
+    outline: none;
+    font-weight: 400;
+    padding: 4px 12px;
+    line-height: 40px;
+    transition: background 0.25s ease-in-out;
+    resize: none;
+    border-radius: var(--radius-rounded-md, 6px);
+    border: 1px solid var(--Greys-grey-200, #E5E7EB);
+    background: #FFF;
+    
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+    &:hover,
+    &:focus {
+        background: var(--background-bg-background, #f4f4f4); 
+        border: 1px solid var(--Greys-grey-200, #E5E7EB);
+        outline: none;
+        box-shadow: none;
+
+    }
+    &:focus-visible {
+      border: 1px solid var(--Greys-grey-200, #E5E7EB) !important;
+      outline: none !important;
+      box-shadow: none !important;
+    }
+  }
+  
+  .inputFieldError {
+    border: 1px solid red;
+  }
+  
+  .errorText {
+    color: red;
+    font-size: 12px;
+    align-self: center;
+  }
+  
+  .contentContainer {
+    height: 433px;
+    width: 468px;
+  }
+  
+  .sectionHeader {
+    color: #1f2937;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 160%;
+    padding: 30px 0 20px;
+  }
+  
+  .textareaGroup {
+    width: 100%;
+    display: flex;
+    margin-bottom: 16px;
+  }
+  
+  .textareaLabel {
+    display: flex;
+    width: 80px;
+    padding-top: 8px;
+    align-items: flex-start;
+    flex-shrink: 0;
+    color: var(--Greys-grey-600, #4b5563);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+  
+  .textareaWrapper {
+    flex: 1;
+  }
+  
+  .textareaField {
+    width: 100%;
+    padding: 8px 12px;
+    border-radius: 4px; 
+    resize: none;
+    height: 85px !important;
+    box-sizing: border-box;
+    color: var(--Greys-grey-800, #1f2937);
+    font-size: 14px;
+    font-weight: 400; 
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  
+  .textareaFieldError {
+    border: 1px solid red !important;
+  }
+  
+  .fieldGroup {
+    width: 100%;
+    display: flex;
+  }
+  
+  .fieldLabel {
+    display: flex;
+    width: 80px;
+    padding-top: 8px;
+    align-items: flex-start;
+    flex-shrink: 0;
+    color: var(--Greys-grey-600, #4b5563);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 14px;
+  }
+  
+  .chipInputWrapper {
+    flex: 1;
+  }
+  
+  .multiChipInput {
+    /* Add any specific styles for MultiChipInput if needed */
+    width: 100%;
+  }
+  
+  .chipInputError {
+    border: 1px solid red; /* Ensure this is applied within MultiChipInput */
+  }
+  
+  .actionButtons {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .createButton {
+    background: #F723F7;
+    color: var(--Greys-grey-50, #F9FAFB);
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;  
+    &:hover {
+      background: #dc1dd8 !important;
+    }
+  }
+   
+.createButtonDisabled {
+    background: #F3F4F6 !important;
+    color: var(--Greys-grey-300, #D1D5DB);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+  }
+ 
+//   .buttonPrimary {
+//     /* Add any additional styles for primary buttons if needed */
+//   }
+  
+//   .buttonGradient {
+//     /* Styles for gradient buttons can be defined here if required */
+//   }
+  
+  /* Focus Styles */
+  .inputField:focus,
+  .textareaField:focus,
+  .multiChipInput:focus-within {
+    border-color: #3b82f6; /* Example focus color */
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.5);
+  }
+  
+  .cancelButton { 
+    background-color: #FFF;
+    border-radius: 6px;
+    border: 1px solid var(--Greys-grey-200, #E5E7EB);
+    color: var(--Greys-grey-700, #374151);
+  }

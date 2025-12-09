@@ -1,0 +1,12 @@
+.skeletonScreenList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.skeletonScreenList .skeletonScreenItems {
+  background: #e6e8ec;
+  width: 220px;
+  height: 184px;
+  border-radius: 8px;
+}

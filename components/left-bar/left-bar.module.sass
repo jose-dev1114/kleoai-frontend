@@ -1,0 +1,499 @@
+@import '../../styles/_sassVariables'
+@import '../../styles/_animation'
+.empty
+  width: 16px
+  height: 16px
+  border-radius: 5px
+  background: #b4b7bd
+
+  display: inline-block
+  margin: 7px 0
+.leftBarContainer
+  width: $leftBarWidth
+  height: 100%
+  padding: 20px 10px
+  position: relative
+  display: flex
+  overflow: visible
+  flex-direction: column
+  justify-content: space-between
+  border-right: 1px solid #E5E7EB
+  background: #FFF
+  .upperPart
+    .logoAndhandleIcon
+      position: relative
+      display: flex
+      justify-content: flex-end
+      align-items: center
+      height: 24px
+      .logo
+        position: absolute
+        top: 50%
+        transform: translateY(-50%)
+        left: 0
+        display: flex
+        gap: 0
+        height: 24px
+        z-index: 0
+        >img
+          height: 20px
+          min-width: 32px
+          width: 32px
+        p
+          font-family: 'Lexend Deca'
+          font-size: 19px
+          font-weight: 700
+          color: #030712
+      .handleIcon
+        cursor: pointer
+        width: 24px
+        aspect-ratio: 1/1
+        display: flex
+        transition: 0.6s
+        transform: rotate(180deg)
+        justify-content: center
+        align-items: center
+        svg
+          height: 24px
+    .handleIconCollapsedContainer
+      display: flex
+      justify-content: center
+      margin-top: 22px
+      .handleIconCollapsed
+        height: 24px
+        aspect-ratio: 1/1
+        background: #F9FAFB
+        border-radius: 6px
+        justify-content: center
+        align-items: center
+        cursor: pointer
+        >svg
+          height: 24px
+    .dropdownBigContainer
+      min-height: 42px
+      .projectSelectorBtn
+        border-radius: 6px
+        border: 1px solid #E5E7EB
+        background: #FFF
+        padding: 8px
+        width: 100%
+        display: flex
+        transition: 0.35s
+        max-height: 42px
+        // overflow: hidden
+        max-height: 36px
+        justify-content: space-between
+        .brandInfo
+          display: flex
+          align-items: center
+          gap: 8px
+          >img
+            height: 20px
+            min-height: 20px
+            min-width: 20px
+            width: 20px
+            transform: translateX(-1px)
+            border-radius: 5px
+          label
+            color: #374151
+            font-weight: 500
+            font-size: 14px
+            white-space: nowrap
+        svg
+          // height: 8px
+          // width: 8px
+          fill: none!important
+    .navMenu
+      display: flex
+      flex-direction: column
+      gap: 5px
+      margin-top: 16px
+      // min-width: 186px
+      .bothIconLineAndBg
+        transition: .3s
+        position: absolute
+        top: 0px
+        z-index: 0
+        pointer-events: none
+        left: 0
+        width: 100%
+        // margin-right: 10px
+        align-items: center
+        gap: 6px
+        display: flex
+        .iconLine
+          display: block
+          background: #F723F7
+          width: 4px
+          height: 16px
+          border-radius: 0 20px 20px 0
+
+        .bg
+          display: block
+          background: rgba(247, 35, 247, 0.05)
+          width: calc(100% - 20px)
+          height: 36px
+          border-radius: 6px
+      a
+        cursor: pointer
+        width: 100%
+        height: 36px
+        display: flex
+        align-items: center
+        padding: 0 8px
+        gap: 10px
+        border-radius: 6px
+        transition: 0.1s
+        &:hover
+          background: #F9FAFB
+
+          //#6B7280 - 374151
+        svg
+          width: 20px!important
+        .settingsIcon
+          path
+            fill: #6B7280
+            stroke: #6B7280
+        .publishIcon
+          path
+            stroke: #6B7280
+          circle
+            fill: #6B7280
+        .smartIcon
+          path
+            stroke: #6B7280
+        .analyticsIcon
+          transform: rotate(180deg)
+          rect, path
+            stroke: #6B7280
+        .aiGalleryIcon
+          rect, path
+            stroke: #6B7280
+        span
+          font-size: 14px
+          white-space: nowrap
+          color: #6B7280
+      .navItemActive
+        .settingsIcon
+          path
+            fill: #374151
+            stroke: #374151
+        .publishIcon
+          path
+            stroke: #374151
+          circle
+            fill: #374151
+        .smartIcon
+          path
+            stroke: #374151
+        .analyticsIcon
+          rect, path
+            stroke: #374151
+        span
+          color: #374151!important
+          font-weight: 600!important
+
+  .bottomPart
+    position: relative
+    display: flex
+    flex-direction: column
+    min-width: 213px
+    padding: 0 6px
+    // zoom: 1.2
+    *
+      letter-spacing: 0.4px
+      white-space: nowrap
+
+    .collapsedBottom
+      position: absolute
+      bottom: 0
+      left: 0
+      animation-name: fadeWithDelay
+      animation-duration: 0.7s
+      display: flex
+      flex-direction: column
+      justify-content: center
+      align-items: center
+      width: 36px
+      z-index: 2
+      display: flex
+      flex-direction: column
+      gap: 24px
+      .crownBtn
+        border: none
+        margin: 0!important
+        background: #030712
+        border-radius: 6px
+        svg
+          path
+            fill: #fff!important
+      .addonProgressCircle
+        cursor: pointer
+        transition: 0.3s
+        &:hover
+          transform: scale(1.05)
+    .headerContainer
+      display: flex
+      align-items: center
+      gap: 6px
+      margin-top: 15px
+      cursor: pointer
+      &:hover
+        .arrowIconContainer
+          background: #F9FAFB
+
+      >h1
+        color: #374151
+        font-size: 14px
+        font-weight: 600
+      .arrowIconContainer
+        transition: 0.3s
+        cursor: pointer
+        height: 24px
+        aspect-ratio: 1/1
+        border-radius: 6px
+
+        svg
+    .usageInfoContainer
+      display: flex
+      align-items: center
+      margin-top: 10px
+      gap: 8px
+      >svg
+        height: 12px
+      >p
+        font-size: 10px
+        color: #6B7280
+        >b
+          color: #374151
+          font-weight: 600
+    .progressBarBg
+      position: relative
+      height: 3px
+      margin-top: 8px
+      background: #F723F726
+      border-radius: 50px
+      .actuallProgress
+        position: absolute
+        width: 0px
+        top: 0
+        border-radius: 50px
+        left: 0
+        transition: .4s
+        height: 100%
+        background: #F723F7
+    .resetBtnFull
+      border: 1px solid #E5E7EB
+      justify-content: center
+      // padding: 13px 0
+      color: #374151
+      margin-top: 24px
+      font-family: Inter
+      width: 100%
+      font-size: 14px
+      font-weight: 600
+      height: 38px
+      border-radius: 6px
+      transition: 0.2s
+      max-height: 38px
+      display: flex
+      justify-content: center
+      align-items: center
+      gap: 5px
+      .iconlottie
+        width: 17px
+        height: 17px
+        stroke: #000
+      &:hover
+        border-color: #ff86fd
+        color: #F9FAFB
+        background-color: #F723F7
+        border-radius: 6px
+        box-shadow: 0px 0px 40px 0px rgba(255, 255, 255, 0.60) inset
+        .iconlottie
+          stroke: #fff
+    .upgradeNow
+      background: #111827
+      margin-top: 24px
+      font-family: Inter
+      width: 100%
+      font-size: 14px
+      font-weight: 500
+      height: 52px
+      border-radius: 6px
+      transition: 0.2s
+      max-height: 38px
+      display: flex
+      justify-content: center
+      color: #fff
+      align-items: center
+      gap: 8px
+      svg, rect
+        height: 16px
+        width: 16px
+
+    .footer
+      margin-top: 24px
+      display: flex
+      justify-content: space-between
+      align-items: center
+      >p
+        color: #6B7280
+        font-size: 10px
+      >ul
+        display: flex
+        list-style: none
+        gap: 8px
+        align-items: center
+        >li
+          color: #6B7280
+          transition: 0.3s
+          font-size: 10px
+          cursor: pointer
+          &:hover
+            color: #374151
+
+.isCollapsed
+  width: 57px
+  // min-width: 57px
+  .handleIcon
+    transform: rotate(180deg)
+  .projectSelectorBtn
+    display: flex
+    // justify-content: center!important
+    align-items: center!important
+    // padding: 5.5px!important
+    width: 100%
+    aspect-ratio: 1/1
+    border-radius: 5px
+
+.orgDropdownContent
+  width: 213px
+  padding: 4px
+  padding-bottom: 29px
+  border-radius: 6px
+  border: 1px solid #E5E7EB
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  max-height: 280px
+  overflow-y: auto
+  position: relative
+  .eachOrg
+    padding: 8px 8px
+    display: flex
+    align-items: center
+    justify-content: space-between
+    border-radius: 6px
+    transition: 0.3s
+    cursor: pointer
+    width: 100%
+    height: 36px
+    &:hover
+      background: #F9FAFB
+
+    .leftPart
+      display: flex
+      align-items: center
+      gap: 8px
+      >img
+        height: 16px
+        aspect-ratio: 1/1
+        border-radius: 5px
+      >label
+        color: #374151
+        font-family: Inter
+        font-size: 13px
+        font-weight: 500
+        cursor: pointer
+
+    .settingsButton
+      border-radius: 3px
+      transform: scale(1.7)
+      border: 0.5px solid #E5E7EB
+      transition: 0.34s
+      svg
+        height: 8px
+        path
+          transition: 0.2s
+      &:hover
+        background: #F3F4F6
+        svg
+          path
+            fill: #6B7280
+  .addChannel
+    display: flex
+    align-items: center
+    gap: 8px
+    padding: 8px 8px
+    border-radius: 6px
+    transition: 0.3s
+    cursor: pointer
+    position: fixed
+    bottom: 0
+    left: 4px
+    right: 4px
+    background: #FFF
+    z-index: 1
+    >span
+      color: #9CA3AF
+      font-family: Inter
+      font-size: 12px
+      font-style: normal
+      font-weight: 500
+    &:hover
+      background: #F9FAFB
+    >svg
+      height: 16px
+
+.profileAvatar
+  cursor: pointer
+  position: relative
+  z-index: 99999
+  border: 1px solid #D1D5DB
+  padding: 1px
+  border-radius: 50%
+  >img
+    height: 24px
+    aspect-ratio: 1/1
+    border-radius: 50%
+    // overflow: hidden
+  .hoverCircle
+.profileHoverCard
+  width: 220px
+  height: 171px
+  padding: 10px 8px
+  border-radius: 6px
+  border: 1px solid #E5E7EB
+  background: #FFF
+  .userInfo
+    display: flex
+    flex-direction: column
+    margin-left: 34px
+    margin-top: 3px
+    >b
+      color: #374151
+      font-size: 12px
+      font-weight: 500
+      line-height: 18px
+    >p
+      color: #374151
+      font-size: 10px
+  >ul
+    margin-top: 12px
+    >li
+      display: flex
+      align-items: center
+      padding: 8px
+      cursor: pointer
+      gap: 8px
+      transition: 0.2s
+      border-radius: 6px
+      box-sizing: border-box
+      color: #374151
+      font-size: 10px
+      font-weight: 500
+      &:hover
+        background: #F9FAFB
+      span
+        letter-spacing: 0.2px
+      svg
+        height: 20px

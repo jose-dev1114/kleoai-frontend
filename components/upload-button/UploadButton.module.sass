@@ -1,0 +1,120 @@
+.uploadButtonContainer
+  border: 2px dashed var(--border-border-input, #E4E4E7)
+  text-align: center
+  display: flex
+  width: 100%
+  max-width: 456px
+  height: 212px
+  margin: 12px auto 0 auto
+  min-height: 80px
+  padding: 4px 12px 1px 12px
+  flex-direction: column
+  justify-content: center
+  align-items: center
+  gap: 13px
+  flex-shrink: 0
+  border-radius: var(--radius-rounded-md, 6px)
+  background: var(--background-bg-background, #FFF)
+  position: relative
+  transition: border 0.3s ease
+  box-sizing: border-box
+
+  @media (max-width: 640px)
+    height: 180px
+    padding: 4px 8px 1px 8px
+
+.dragging
+  border: 2px dashed #007bff
+
+.filePreview
+  width: 100%
+  max-width: 265px
+  height: 55px
+  flex-shrink: 0
+  border-radius: 6px
+  background: var(--Greys-grey-100, #F3F4F6)
+  display: flex
+  align-items: center
+  gap: 10px
+  color: var(--Greys-grey-800, #1F2937)
+  padding: 10px
+  box-sizing: border-box
+
+.fileIcon
+  width: 40px
+  height: 40px
+  flex-shrink: 0
+  border-radius: 6px
+  background: #F723F7
+  display: flex
+  align-items: center
+  justify-content: center
+
+.lottieIcon
+  background: transparent
+  width: 20px
+  height: 20px 
+
+.fileIconSpan
+    width: 20px
+    height: 20px 
+    display: flex
+    align-items: center
+    justify-content: center
+
+    svg
+        fill: white
+        width: 20px
+        height: 20px
+
+.fileInfo
+  display: grid
+
+.fileName
+  color: var(--Greys-grey-800, #1F2937)
+  font-size: 12px
+  font-style: normal
+  font-weight: 600
+  line-height: 160%
+
+.fileType
+  color: var(--Greys-grey-400, #9CA3AF)
+  font-size: 12px
+  font-style: normal
+  font-weight: 400
+  line-height: 160%
+  text-align: left
+
+.closeIcon
+  width: 11.11px
+  height: 11.11px
+  position: absolute
+  right: 10px
+  top: 50%
+  transform: translateY(-50%)
+  cursor: pointer
+
+.dragDropText,
+.orText
+  color: var(--Greys-grey-400, #9CA3AF)
+  text-align: center
+  font-family: "Inter", sans-serif
+  font-size: 14px
+  font-style: normal
+  font-weight: 400
+  line-height: 20px
+
+.orText
+  margin-top: 8px
+
+.button
+  // Add any specific styles for the Button component if needed
+
+.hidden
+  display: none
+
+.uploadButton
+  background-color: #FFF
+  border-radius: 6px
+  border: 1px solid var(--Greys-grey-200, #E5E7EB)
+  color: var(--Greys-grey-700, #374151)

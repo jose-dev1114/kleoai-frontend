@@ -1,0 +1,64 @@
+.moreActions
+  background: #fff
+  border-radius: 6px
+  border: 1px solid #E5E7EB
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  padding: 5px
+  .eachAction
+    display: flex
+    cursor: pointer
+    align-items: center
+    justify-content: space-between
+    color: #374151
+    font-size: 12px
+    font-weight: 500
+    padding: 6px 0
+    padding-left: 12px
+    padding-right: 8px
+    text-transform: capitalize
+    border-radius: 5px
+    &:hover
+      background: #F9FAFB
+    .shortCut
+      color: #747a86
+    .leftPart
+      display: flex
+      align-items: center
+      gap: 5px
+  .deleteAction
+    color: #E23636
+    &:hover
+      background: rgba(226, 54, 54, 0.05)
+
+.statusFilterContainer
+  display: flex
+  align-items: center 
+  justify-content: space-between
+  border: 1px solid #E5E7EB
+  border-radius: 6px
+  height: 32px
+  // width: 84px
+  padding: 12px
+  .leftPart
+    display: flex
+    align-items: center
+    gap: 5px
+    min-width: 0
+    overflow: hidden
+    .statusFilterP
+      text-transform: capitalize
+      white-space: nowrap
+      overflow: hidden
+      max-width: 100%
+      width: 100%
+      color: #374151
+      font-size: 12px
+      font-weight: 600
+  .arrowIcon
+    flex-shrink: 0
+    margin-left: 8px
+    path
+      stroke: #374151
+  >svg:not(.arrowIcon)
+    path
+      stroke: #374151

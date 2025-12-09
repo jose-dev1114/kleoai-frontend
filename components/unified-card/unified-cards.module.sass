@@ -1,0 +1,626 @@
+.unifiedPost
+  background: #fff
+  border-radius: 6px
+  // overflow-x: visible
+  display: flex
+  flex-direction: column
+  padding-top: 9.6px
+
+  .upperPart
+    .row1
+      display: flex
+      justify-content: space-between
+      align-items: center
+      height: 25px
+      padding: 0 9.6px
+      .leftPart
+        display: flex
+        align-items: center
+        gap: 6.5px
+        .avatarContainer
+          position: relative
+          height: 29px
+          aspect-ratio: 1/1
+          >svg, img
+            height: 100%
+            width: 100%
+            position: absolute
+            top: 0
+            border-radius: 50%
+            left: 0
+          >img
+        .usernameContainer
+          .actualUsername
+            color: #000
+            font-family: Inter
+            font-size: 9.6px
+            font-weight: 700
+          .dateContainer
+            display: flex
+            align-items: center
+            gap: 6.4px
+            margin-top: 1.6px
+            >p
+              color: #65676B
+              font-family: Inter
+              font-size: 9.6px
+              font-style: normal
+            .dot
+              font-size: 7px
+              color: #65676B
+            .globeContainer
+              display: flex
+              align-items: center
+              >svg
+          .xUsername
+            color: #5B7083
+            font-family: Inter
+            font-size: 10px
+            margin-top: 2.5px
+            font-weight: 500
+      .rightPart
+        ellipse
+          fill: #000
+
+    .postText
+      margin: 0 9.6px
+      margin-top: 4.5px
+      color: #0F1419
+      font-size: 12px
+      line-height: 15px
+      min-height: 30px
+      margin-bottom: 8.8px
+      >span
+        font-weight: 600
+        cursor: pointer
+    .textPlaceholder
+      color: #9CA3AF
+//---------- INSTAGRAM POST MODIFICATIONS
+.threadContainer
+  position: relative
+  background: #fff
+  border-radius: 10px
+  overflow: hidden
+  // max-height: 500px
+  .threadPole
+    position: absolute
+    top: 37px
+    left: 14px
+    width: 2px
+    height: 100%
+    background: #E5E7EB
+.threadPost
+  // overflow: auto!important
+  width: 91.8%
+  margin-left: auto
+.post_INSTAGRAM
+  .avatarContainer
+    >img
+      transform: scale(0.84) translateX(-0.4px)
+  .postText
+    line-height: 14px!important
+    margin-top: 0!important
+    .hashtag
+      color: #3EA9E5
+      font-weight: 500
+//---------- FACEBOOK POST MODIFICATIONS
+.post_FACEBOOK
+  .avatarContainer
+    height: 25px!important
+  .postText
+    line-height: 14px!important
+  .imgGrid
+    margin-top: 4px!important
+//---------- TWITTER POST MODIFICATIONS
+.post_X
+  padding-top: 7.6px
+  .row1
+    height: fit-content!important
+  .avatarContainer
+    height: 35px!important
+  .postText
+    line-height: 15px
+  .imgGrid
+    margin-top: 4px!important
+//---------- PINTEREST POST MODIFICATIONS
+.post_PINTEREST
+  padding-top: 0!important
+  .imgGrid
+    margin-top: 0px!important
+    height: 371px
+  .pint
+    .row1
+      display: flex
+      margin-top: 4.8px
+      justify-content: space-between
+      align-items: center
+      height: 22px
+      .left
+        display: flex
+        align-items: center
+        gap: 4px
+        >img
+          height: 16px
+          border-radius: 50%
+
+        >p
+          color: #000
+          font-family: Inter
+          font-size: 9.6px
+          font-weight: 700
+      >svg
+    >h2
+      color: #000
+      margin-top: 5px
+      font-size: 16px
+      font-weight: 500
+      padding: 0 9.6px
+      // margin-bowttom: 4px
+  .postText
+    margin-top: 4px!important
+//---------- PINTEREST POST MODIFICATIONS
+.post_BUSINESS
+  position: relative
+  padding-top: 0!important
+  overflow-y: auto
+  .dateShadow
+    width: 100%
+    height: 59.2px
+    position: absolute
+    background: linear-gradient(180deg, #000 -70.27%, rgba(0, 0, 0, 0.00) 100%)
+    top: 0
+    left: 0
+    >p
+      margin-top: 12px
+      margin-left: 8px
+      color: #FFF
+      font-size: 11.2px
+  .imgGrid
+    margin-top: 0px!important
+    height: 320px
+  .googleInfo
+    margin-top: 9px
+    margin-left: 10px
+    // margin-bottom: 5px
+    .title
+      color: #000
+      font-size: 9.6px
+      font-weight: 500
+    .date
+      color: #A4A4A4
+      font-size: 8px
+      margin-top: 5px
+  .offerDate
+    display: flex
+    align-items: center
+    gap: 9px
+    .date
+      margin-top: 0!important
+  .couponContainer
+    position: relative
+    margin: 9.6px
+    flex-direction: column
+    display: flex
+    justify-content: center
+    align-items: center
+    height: 50px
+    gap: 4px
+    >svg
+      position: absolute
+      top: 0
+      left: 0
+      z-index: 0
+    >h1
+      color: #000
+      position: relative
+      z-index: 1
+      text-align: center
+      font-size: 11.2px
+      font-weight: 600
+    >p
+      color: #6E6E6E
+      text-align: center
+      position: relative
+      z-index: 1
+      font-size: 8px
+  .lastRow
+    display: flex
+    justify-content: space-between
+    margin: 0 10px
+    margin-bottom: 14px
+    .redeem
+      color: #3771C8
+      font-size: 8px
+      font-weight: 600
+      text-decoration-line: underline
+      cursor: pointer
+    .terms
+      color: #6E6E6E
+      font-size: 8px
+      letter-spacing: 0.08px
+  .postText
+    line-height: 12px!important
+    font-size: 10px!important
+    margin: 10px
+    // margin-top: 0px!important
+
+  .eventBottomSvg
+    margin: 0 auto
+    margin-bottom: 10px
+    margin-top: 36px
+
+.imgGrid
+  display: grid
+  margin-top: 5px
+  width: 100%
+  height: 328px 
+  overflow: hidden
+  // border-radius: 10px
+  gap: 2px // Adding a 2px white gap between all images
+
+  .imgPart
+    background-size: contain
+    background-repeat: no-repeat
+    background-position: center
+    position: relative
+    // border-radius: 5px
+    overflow: hidden
+    
+    .imageContainer
+      width: 100%
+      height: 100%
+      position: relative
+
+  // Single image - takes full width and height
+  &.img1
+    .imgPart
+      grid-column: 1 / -1
+      grid-row: 1 / -1
+      width: 100%
+      height: 100%
+
+  // Two images - split 50/50 horizontally
+  &.img2
+    grid-template-columns: 50% 50%
+    .imgPart
+      height: 100%
+
+  // Three images - first takes 50% width, second two split the right half vertically
+  &.img3
+    grid-template-columns: 50% 50%
+    grid-template-rows: 50% 50%
+
+    .imgPart
+      &:nth-child(1)
+        grid-row: 1 / span 2
+        height: 100%
+        width: 100%
+
+      &:nth-child(2), &:nth-child(3)
+        grid-row: span 1
+        width: 100%
+        height: 100%
+
+  // Four images or more - split into grid of 4
+  &.img4, &.img4plus
+    grid-template-columns: 50% 50%
+    grid-template-rows: 33.33% 33.33% 33.33%
+    .imgPart
+      &:nth-child(1)
+        grid-row: 1 / span 3
+        height: 100%
+
+      &:nth-child(2), &:nth-child(3), &:nth-child(4)
+        height: 100%
+
+  .extraOverlay
+    position: relative
+
+  .extraCount
+    position: absolute
+    bottom: 0
+    right: 0
+    background-color: rgba(0, 0, 0, 0.5)
+    color: white
+    padding: 10px
+    border-radius: 0 0 10px 0
+    font-size: 20px
+    height: 100%
+    width: 100%
+    display: flex
+    justify-content: center
+    align-items: center
+    font-weight: bold
+
+.videoContainer
+  background: #fff
+  border-radius: 10px
+  height: 460px
+  display: flex
+  justify-content: center
+  overflow: auto
+
+// Instagram Swiper styles
+.instaSwiperContainer
+  position: relative
+  width: 100%
+  margin-top: 4px
+  height: 353px
+
+  .instaSwiper
+    width: 100%
+    height: 100%
+    border-radius: 4px
+    overflow: hidden
+
+  .swiperMedia
+    width: 100%
+    height: 100%
+    object-fit: contain
+
+  .customPrev, .customNext
+    position: absolute
+    top: 50%
+    transform: translateY(-50%)
+    z-index: 10
+    width: 28px
+    height: 28px
+    border-radius: 50%
+    display: flex
+    align-items: center
+    justify-content: center
+    cursor: pointer
+
+  .arrowWrapper
+    display: flex
+    align-items: center
+    justify-content: center
+    border-radius: 50%
+    overflow: hidden
+    width: 18px
+    height: 18px
+    transform: scale(1.2)
+
+  .customPrev
+    left: 8px
+
+    .leftArrow
+      transform: rotate(180deg)
+      width: 100%
+      height: 100%
+
+  .customNext
+    right: 8px
+
+    svg
+      width: 100%
+      height: 100%
+
+  .customPagination
+    position: absolute
+    bottom: 8px
+    left: 0
+    right: 0
+    display: flex
+    justify-content: center
+    z-index: 10
+
+    :global(.swiper-pagination-bullet)
+      width: 6px
+      height: 6px
+      background: rgba(255, 255, 255, 0.5)
+      opacity: 1
+      margin: 0 2px
+
+    :global(.swiper-pagination-bullet-active)
+      background: #fff
+
+  .hidden
+    display: none
+    padding: 8px 0
+    max-height: 460px
+    display: flex
+    justify-content: center
+.actualContentContainer
+  position: relative
+  width: 100%
+  height: 100%
+  background: #000
+  border-radius: 4.8px
+  overflow: hidden
+  box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.20)
+  >video
+    position: absolute
+    top: 0
+    left: 0
+    height: 100%
+    min-height: 100%
+    width: 100%
+  .infoLayer
+    position: absolute
+    top: 0
+    display: flex
+    flex-direction: column
+    justify-content: space-between
+    left: 0
+    height: 100%
+    width: 100%
+    pointer-events: none
+    // align-items: flex-end
+    .row1
+      display: flex
+      margin-top: 4.8px
+      padding: 0 10px
+      justify-content: space-between
+      align-items: center
+      .left
+        display: flex
+        align-items: center
+        gap: 4px
+        .avatarContainer
+          height: 24px
+          width: 24px
+          >img
+            height: 100%
+            width: 100%
+            border-radius: 50%
+            object-fit: cover
+        >p
+          color: #fff
+          font-family: Inter
+          font-size: 9.6px
+          font-weight: 700
+
+      >svg
+        ellipse
+          fill: #fff
+    .bottomPartStory
+      width: 100%
+      display: flex
+      justify-content: end
+      margin-bottom: 10px
+      padding: 0 10px
+      .igStoryControls
+    .reelContainer
+      padding: 10px
+      display: flex
+      // background: red
+      height: 100%
+      align-items: flex-end
+      justify-content: space-between
+      .leftPart
+        display: flex
+        flex-direction: column
+        width: fit-content
+        .user
+          display: flex
+          align-items: center
+          gap: 4px
+          .avatarContainer
+            height: 24px
+            width: 24px
+            >img
+              height: 100%
+              width: 100%
+              border-radius: 50%
+              object-fit: cover
+          >p
+            color: #fff
+            font-family: Inter
+            font-size: 9.6px
+            font-weight: 700
+        .postText
+          margin-top: 4px
+          color: #FFF
+          font-size: 8px
+      >svg
+
+.postText_BUSINESS
+.postText_FACEBOOK
+.postText_X
+.postText_PINTEREST
+.postText_INSTAGRAM
+  min-height: 32px!important
+
+// Loading Animation Styles
+.imageContainer
+  position: relative
+  width: 100%
+  height: 100%
+  overflow: hidden
+
+.imagePlaceholder
+  position: absolute
+  top: 0
+  left: 0
+  width: 100%
+  height: 100%
+  background: #f8f9fa
+  border-radius: inherit
+  z-index: 1
+  
+  .placeholderContent
+    width: 100%
+    height: 100%
+    background: #e9ecef
+    border-radius: inherit
+
+.avatarPlaceholder
+  position: absolute
+  top: 0
+  left: 0
+  width: 100%
+  height: 100%
+  background: #f8f9fa
+  border-radius: 50%
+  z-index: 1
+  
+  .placeholderContent
+    width: 100%
+    height: 100%
+    background: #e9ecef
+    border-radius: 50%
+
+.imageSkeleton
+  position: absolute
+  top: 0
+  left: 0
+  width: 100%
+  height: 100%
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%)
+  background-size: 200% 100%
+  border-radius: inherit
+  z-index: 1
+
+.avatarSkeleton
+  position: absolute
+  top: 0
+  left: 0
+  width: 100%
+  height: 100%
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%)
+  background-size: 200% 100%
+  border-radius: 50%
+  z-index: 1
+
+.shimmer
+  width: 100%
+  height: 100%
+  background: linear-gradient(90deg, transparent 25%, rgba(255, 255, 255, 0.4) 50%, transparent 75%)
+  background-size: 200% 100%
+  animation: shimmer 1.5s infinite
+
+@keyframes shimmer
+  0%
+    background-position: -200% 0
+  100%
+    background-position: 200% 0
+
+.loadingImage
+  width: 100%
+  height: 100%
+  object-fit: cover
+  transition: opacity 0.3s ease-in-out
+  position: relative
+  z-index: 2
+
+.loadingAvatar
+  width: 100%
+  height: 100%
+  border-radius: 50%
+  object-fit: cover
+  transition: opacity 0.3s ease-in-out
+  position: relative
+  z-index: 2
+
+.imageLoaded
+  opacity: 1 !important
+
+.avatarLoaded
+  opacity: 1 !important
+
+.gridImage
+  border-radius: inherit
+
+.videoPreview
+  border-radius: 4.8px

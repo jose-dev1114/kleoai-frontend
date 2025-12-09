@@ -1,0 +1,40 @@
+.upgradeNow {
+  background: #F723F7;
+  margin-top: 24px;
+  font-family: Inter;
+ 
+  font-size: 14px;
+  font-weight: 500;
+  height: 52px;
+  border-radius: 6px;
+  transition: 0.2s;
+  max-height: 38px;
+  display: flex;
+  justify-content: center;
+  color: #fff;
+  align-items: center;
+  gap: 8px;
+  svg, rect {
+    height: 16px;
+    width: 16px;
+  }
+}
+
+.postManually {
+  background: #fff;
+  margin-top: 24px;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  height: 52px;
+  border-radius: 6px;
+  transition: 0.2s;
+  max-height: 38px;
+  display: flex;
+  justify-content: center;
+  color: #111827;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e5e7eb;
+  margin-right: 10px;
+}

@@ -1,0 +1,257 @@
+@import "../../../styles/_animation";
+
+.loadingButton {
+  width: 40px;
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  svg * {
+    fill: #f15a66;
+  }
+}
+
+.modalOverlay {
+  left: 0;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  justify-content: center;
+  z-index: 99999;
+  width: 100%;
+  overflow: hidden;
+  background-color: rgba(3, 7, 18, 0.7); // Corrected rgba syntax
+
+  &:global(.ReactModal__Overlay--after-open) {
+    opacity: 1;
+  }
+
+  &:global(.ReactModal__Overlay--before-close) {
+    opacity: 0;
+  }
+
+  .closebutton {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 8px;
+    border-radius: 3px;
+    cursor: pointer; // Added for better UX
+
+    svg {
+      width: 10px;
+      transition: stroke 0.3s ease-in-out;
+
+      path {
+        stroke: #030712;
+        stroke-width: 1px;
+      }
+    }
+
+    &:hover {
+      svg path {
+        stroke: #7d7e84;
+      }
+    }
+  }
+}
+
+.modalContent {
+  position: relative;
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  max-width: 480px;
+  width: 100%;
+  outline: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  animation: topBottom 0.2s cubic-bezier(0.47, 0, 0.745, 0.715);
+  .modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+
+    h2 {
+      color: #1f2937;
+      font-family: Inter, sans-serif; // Added fallback font
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 18px;
+      letter-spacing: -0.4px;
+      text-align: left;
+      width: 100%;
+    }
+  }
+
+  .modalBody {
+    margin-bottom: 24px;
+
+    p {
+      color: #6b7280;
+      font-size: 14px;
+      line-height: 20px;
+
+      span {
+        color: #db2f43;
+        font-weight: 600;
+      }
+    }
+
+    .highlight {
+      font-weight: 500;
+    }
+  }
+
+  .forminput {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin-bottom: 5px;
+    & > p {
+      color: #6b7280;
+      font-family: Inter;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+
+    & > span {
+      color: #6b7280;
+      font-family: Inter;
+      font-size: 13px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      background-color: #d1d5db3e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 2px;
+      width: max-content;
+      margin-top: 4px;
+      padding: 2px 5px;
+    }
+    }
+
+
+    input {
+      border-radius: 6px;
+      background: #fff;
+      font-size: 12px;
+      color: #6b7280;
+      border: 1px solid transparent;
+      transition: all 0.3s ease-in-out;
+      &:focus {
+        border: 1px solid #d1d5db;
+        outline: none;
+      }
+
+      width: 100%;
+      box-shadow: 0px 0px 0px 1px rgba(0, 0, 0, 0.11),
+        0px 0px 1px 0px rgba(0, 0, 0, 0.07);
+      padding: 10px;
+    }
+
+    .right {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      height: 41px;
+      align-items: center;
+      button {
+        padding: 10px 16px;
+        width: max-content;
+        // margin-top: 5px;
+        background: unset;
+        border: 1px solid #f15a66;
+        color: #f15a66;
+        text-align: center;
+        border-radius: 6px;
+        font-family: Inter;
+        height: 36px;
+        min-width: 100px;
+        // min-width: max-content;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 600;
+        box-shadow: none !important;
+        position: relative;
+        right: 0;
+        line-height: normal;
+      }
+    }
+  }
+  .modalFooter {
+    display: flex;
+    justify-content: flex-end;
+
+    .buttons {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 7px;
+      width: 412px;
+
+      .deleteButton {
+        border-radius: 6px;
+        background: #f723f7;
+        box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+        padding: 8px 16px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        color: #fafafa;
+        font-family: Inter, sans-serif; // Added fallback font
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 20px;
+        transition: background 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        cursor: pointer; // Added for better UX
+
+        &:hover:not(:disabled) {
+          background: #dc1dd8;
+        }
+
+        &:disabled {
+          opacity: 0.7;
+          cursor: not-allowed;
+        }
+
+        &.org {
+          background: #f15a66 !important;
+          color: #fff;
+        }
+      }
+
+      .cancelButton {
+        border-radius: 6px;
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
+        padding: 8px 16px;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        color: #4b5563;
+        font-family: Inter, sans-serif;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 20px;
+        transition: all 0.3s ease-in-out;
+        cursor: pointer;
+
+        &:hover {
+          background: #f3f4f6;
+          color: #1f2937;
+        }
+      }
+    }
+  }
+}

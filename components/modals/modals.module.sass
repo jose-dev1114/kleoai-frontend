@@ -1,0 +1,87 @@
+@import  '../../styles/_sassVariables'
+.defaultM
+  margin: auto
+  max-width: 100%
+  background: #fff
+  border-radius: 16px
+  width: 920px
+  color: #383356
+  height: 85vh
+  position: relative
+  box-sizing: border-box
+  @media (max-width: 767px)
+    position: fixed
+    border-radius: 0
+    top: 0
+    left: 0
+    right: 0
+    bottom: 0
+    overflow: hidden auto
+    height: 100vh!important
+    width: 100%!important
+    &::-webkit-scrollbar
+      display: none
+  .closeModal
+    // background: red
+    padding: 1em
+    position: absolute
+    top: 1em
+    right: 1em
+
+.noSizes
+  padding: 0!important
+  height: fit-content!important
+  width: fit-content!important
+
+.createOrgModal
+.orgListModal
+.orgProfileModal
+.orgSwitcherModal
+
+.logoutModal
+  padding: 2em
+  height: 190px
+  box-sizing: border-box
+  width: 380px
+  h1
+    margin: 0
+    text-align: center
+    font-size: 25px
+    color: #383356
+    font-weight: 500
+  p
+    text-align: center
+    margin-top: 8px
+    color: #656080
+  .controls
+    display: flex
+    align-items: center
+    gap: 1em
+    margin-top: 1.5em
+    justify-content: center
+    button
+      height: 45px
+      border-radius: 10px
+      padding: 0 2em
+      font-weight: 500
+
+    .primary
+      background: $primary
+      color: #EFEAE5
+    .secondary
+      background: #e3e3e3
+      color: #383356
+.overlayModal  
+  left: 0
+  top: 0
+  height: 100vh
+  // max-height: 100vh
+  display: flex
+  align-items: center
+  position: fixed
+  justify-content: center
+  z-index: 99999
+  width: 100%
+  overflow: hidden
+  background-color: rgba(#030712, 0.7)
+  animation: fade 0.25s cubic-bezier(0.47, 0, 0.745, 0.715)

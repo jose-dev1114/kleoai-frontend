@@ -1,0 +1,107 @@
+.skeletonContainer {
+  display: flex;
+  gap: 12px;
+  
+  &.small {
+    .skeletonPhoto {
+      width: 60px;
+      height: 60px;
+    }
+    .spinner {
+      width: 12px;
+      height: 12px;
+    }
+  }
+  
+  &.medium {
+    .skeletonPhoto {
+      width: 80px;
+      height: 80px;
+    }
+    .spinner {
+      width: 16px;
+      height: 16px;
+    }
+  }
+  
+  &.large {
+    .skeletonPhoto {
+      width: 100px;
+      height: 100px;
+    }
+    .spinner {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
+.skeletonPhoto {
+  background: #F3F4F6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 80px;
+  min-width: 80px;
+  animation: skeletonPulse 2s ease-in-out infinite;
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.6) 50%,
+      transparent 100%
+    );
+    animation: shimmer 1.5s ease-in-out infinite;
+    border-radius: inherit;
+  }
+}
+
+.spinner {
+  border: 2px solid rgba(247, 35, 247, 0.2);
+  border-top: 2px solid #F723F7;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  z-index: 1;
+  position: relative;
+}
+
+.spinnerInner {
+  width: 100%;
+  height: 100%;
+  border: 1px solid transparent;
+  border-top: 1px solid rgba(247, 35, 247, 0.6);
+  border-radius: 50%;
+  animation: spin 1.5s linear infinite reverse;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes skeletonPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

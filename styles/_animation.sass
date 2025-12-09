@@ -1,0 +1,109 @@
+@keyframes bottomTop
+  0%
+    transform: translateY(2em)
+    opacity: 0
+
+  100%
+    opacity: 1
+    transform: translateY(0em)
+
+@keyframes topBottomLanding
+  0%
+    transform: translateY(-2em)
+    opacity: 0
+    border-bottom: 1px solid transparent
+
+  100%
+    opacity: 1
+    transform: translateY(0em)
+    border-bottom: 1px solid var(--Greys-grey-200, #e5e7eb)
+
+@keyframes topBottom
+  0%
+    transform: translateY(-2em)
+    opacity: 0
+
+  100%
+    opacity: 1
+    transform: translateY(0em)
+@keyframes slideAside
+  0%
+    transform: translateX(-2em)
+    opacity: 0
+  100%
+    opacity: 1
+    transform: translateY(0em)
+@keyframes slideAsideOpposite
+  0%
+    transform: translateX(2em)
+    opacity: 0
+  100%
+    opacity: 1
+    transform: translateY(0em)
+
+@keyframes slideUp
+  0%
+    top: 100%
+  100%
+    top: 4em
+
+@keyframes fade
+  0%
+    opacity: 0
+
+  100%
+    opacity: 1
+
+@keyframes fadeWithDelay
+  0%
+    opacity: 0
+  30%
+    opacity: 0
+  100%
+    opacity: 1
+
+@keyframes shake
+  0%
+    transform: translate(3px, 0)
+  50%
+    transform: translate(-3px, 0)
+  100%
+    transform: translate(0, 0)
+
+@keyframes zoomIn
+  from
+    transform: scale(1.2)
+    opacity: 0
+  to
+    transform: scale(1)
+    opacity: 1
+
+@keyframes semizoomIn
+  from
+    transform: scale(1.02)
+    opacity: 0
+  to
+    transform: scale(1)
+    opacity: 1
+@keyframes spin
+  to
+    transform: rotate(360deg)
+
+@keyframes pulse
+  0%, 100%
+    opacity: 1
+  50%
+    opacity: 0.5
+
+@keyframes messageAnimation
+  0%
+    transform: translateY(20px) translateX(-50px) scale(0.8)
+    opacity: 0
+
+  60%
+    transform: translateY(0) translateX(0) scale(1.1)
+    opacity: 1
+
+  100%
+    transform: translateY(0) translateX(0) scale(1)
+    opacity: 1

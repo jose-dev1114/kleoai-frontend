@@ -1,0 +1,129 @@
+@import "../../../styles/_animation.sass";
+
+.feedContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 50px;
+  color: black;
+}
+
+.feedContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comingSoon {
+  color: var(--Greys-grey-500, #6B7280);
+  text-align: center;
+  font-family: Inter;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 160%;
+}
+
+.title {
+  color: var(--Greys-grey-800, #1F2937);
+  text-align: center;
+  font-family: Inter;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 160%;
+}
+
+.subtitle {
+  width: 490px;
+  color: var(--Greys-grey-800, #1F2937);
+  text-align: center;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 160%;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  width: 100%;
+  gap: 70px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #6B7280;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%;
+    gap: 10px;
+    width: 190px;
+  }
+}
+
+.notifyMeContainer { 
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  position: relative;
+  width: 100%;
+}
+
+.notifyMeImage {
+    position: relative; /* Allows the button to be placed inside */ 
+    border-radius: 8px;
+    background: url("/icons/feed/imageblur.png") lightgray -2.505px -4.479px / 100.54% 96.784% no-repeat;
+    height: 350px;
+    width: 100%;
+    filter: blur(10px);
+  
+  }
+
+  .notifyBtnContainer {
+    position: absolute; 
+  top: 50%;  
+  left: 50%; 
+  transform: translate(-50%, -50%);  
+  }
+
+  .notifyBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #fff;
+    padding: 10px;
+    background-color: var(--Primary, #F723F7);
+    border-radius: 10px;
+    cursor: pointer;
+    width: 154px;
+    height: 48px;
+    backdrop-filter: blur(0); 
+  }
+
+.notifyText {
+  color: var(--Greys-grey-50, #F9FAFB);
+  text-align: center;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.32px;
+}
+
+.notificationMessage {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--Greys-grey-200, #E5E7EB);
+  background: var(--Greys-grey-50, #F9FAFB);
+  box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.1), 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+  width: 387px;
+  height: 48px;
+  padding: 10px;
+  animation: bottomTop 0.2s linear;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover Effects</title>
+  <style>
+    /* Container to hold both elements */
+    .container {
+      position: relative;
+      width: 200px;
+      height: 200px;
+    }
+
+    /* Static (bottom) element */
+    .static-element {
+      width: 100%;
+      height: 100%;
+      background-color: lightblue;
+      position: relative;
+      transition: background-color 0.3s;
+    }
+
+    /* Hover effect for the static (bottom) element */
+    .static-element:hover {
+      background-color: lightgreen;
+    }
+
+    /* Absolutely positioned (top) element */
+    .absolute-element {
+      width: 50%;
+      height: 50%;
+      background-color: rgba(255, 0, 0, 0.5);
+      position: absolute;
+      top: 0;
+      left: 0;
+      transition: background-color 0.3s;
+    }
+
+    /* Hover effect for the absolute (top) element */
+    .absolute-element:hover {
+      background-color: rgba(255, 0, 0, 0.8);
+      pointer-events: none; /* Temporarily disable pointer events on hover */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Static bottom element -->
+    <div class="static-element">
+      Static Element (Bottom)
+    </div>
+
+    <!-- Absolutely positioned top element -->
+    <div class="absolute-element">
+      Absolute Element (Top)
+    </div>
+  </div>
+
+</body>
+</html>

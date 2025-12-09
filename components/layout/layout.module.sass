@@ -1,0 +1,33 @@
+@import "../../styles/_sassVariables"
+.layout
+  height: 100vh
+  display: flex
+  .pageContent
+    height: 100vh
+    overflow-y: auto
+    transition: 0.35s
+    // width: calc( 100% - $leftBarWidth - $rightBarWidth )
+    // width: 100%
+
+.breakPointDisclaimer
+  display: none
+  @media (max-width: 1176px)
+    display: block
+    position: absolute
+    bottom: 0
+    left: 0
+    right: 0
+    background: #F3F4F6
+    top: 0
+    z-index: 9999
+    display: flex
+    justify-content: center
+    align-items: center
+    p
+      color: #4B5563
+      width: 500px
+      line-height: 150%
+      text-align: center
+      font-size: 16px
+      font-weight: 500
+      letter-spacing: -0.154px

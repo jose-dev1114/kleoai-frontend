@@ -1,0 +1,430 @@
+@import "../../../styles/_animation.sass"
+.eventComponent
+  background: #F3F4F6
+  border-radius: 6px
+  padding: 8px 8px
+  display: flex
+  flex-direction: column
+  border: 1px solid #E5E7EB
+  gap: 6px
+  margin: 0 7px
+  // z-index: 0!important
+  .upperPart
+    display: flex
+    align-items: center
+    // justify-content: space-between
+    gap: 8px
+    overflow: hidden
+    >b
+      color: #374151
+      font-size: 10px
+      font-weight: 600
+      white-space: nowrap
+    >p
+      font-size: 10px
+      white-space: nowrap
+      color: #4B5563
+      font-weight: 500
+      text-align: left
+  .bottomPart
+    display: flex
+    align-items: center
+    justify-content: space-between
+    .leftSocials
+      display: flex
+      gap: 5px
+      &.leftSocialsMore
+        gap: 0px
+      >svg
+        transform: scale(1.1)
+        height: 14px
+    .rightDetails
+      display: flex
+      gap: 4px
+      align-items: center
+      >img
+        height: 15px
+      .statusDot
+        width: 8px
+        height: 8px
+        aspect-ratio: 1/1
+        border-radius: 50%
+      .statusDotAPPROVED
+        background: #0EA5E9
+
+.isPastEvent
+  background: #F3F4F6!important
+  p, b
+    color: #9CA3AF!important
+  svg
+    opacity: 0.6
+.postsPage
+  height: 100%
+  background: #F3F4F6
+  position: relative
+  overflow: hidden
+
+  .toolBar
+    display: flex
+    justify-content: space-between
+    height: 64px
+    align-items: center
+    padding: 0 16px
+    background: #fff
+    border-bottom: 1px solid #E5E7EB
+    .leftPart
+      display: flex
+      align-items: center
+      gap: 7px
+      >button
+        width: 32px
+        aspect-ratio: 1/1
+        display: flex
+        justify-content: center
+        align-items: center
+        border-radius: 6px
+        border: 1px solid #E5E7EB
+        transition: all 0.2s
+        &:hover
+          background: #F3F4F6
+        >svg
+          width: 12px
+          >path
+            fill: #374151
+      .todayBtn
+        max-height: 32px
+        padding: 0 32px
+        color: #374151
+        font-weight: 600
+        font-family: 'Inter'
+        font-size: 12px
+      .backBtn
+        >svg
+          transform: rotate(90deg)
+      .nextBtn
+        >svg
+          transform: rotate(-90deg)
+      >h3
+        color: #030712
+        font-size: 17px
+        font-weight: 600
+        margin-left: 9px
+    .rightPart
+      display: flex
+      gap: 10px
+      align-items: center
+      .timeZone
+        display: flex
+        gap: 5px
+        align-items: center
+        p
+          color: #6B7280
+          font-size: 12px
+        >svg
+          height: 12px
+      .navButton
+        &:focus
+          background: none
+        .typeName
+          color: #374151
+          font-size: 12px
+          font-weight: 600
+          font-family: 'Inter'
+        .filterAmount
+          background: #F723F726
+          margin-left: 4px
+          color: #111827
+          font-family: Inter
+          font-size: 10px
+          border-radius: 12px
+          font-weight: 600
+          height: fit-content
+          padding: 0px 6px
+          min-width: 25px
+        svg
+          path
+            fill: #000!important
+      .newBtn
+        background: #F723F7
+        padding: 10px 14px
+        color: #F9FAFB
+        svg
+          height: 11px
+          path
+            fill: #F9FAFB
+      .statusFilterContainer
+        display: flex
+        align-items: center
+        height: 100%
+        justify-content: space-between
+        border: 1px solid #E5E7EB
+        border-radius: 6px
+        height: 36px
+        width: 114px
+        padding: 12px
+        .statusFilterP
+          margin-right: 12px
+          text-transform: capitalize
+          color: #374151
+          font-size: 12px
+          font-weight: 600
+        >svg
+          height: 6px
+          path
+            fill: #374151
+
+  .customBg
+    width: 100%
+  .futureDays
+    background: transparent
+  .pastDays
+    background: #F9FAFB!important
+
+  .cellHeader
+    display: flex
+    justify-content: space-between
+    align-items: center
+    >p
+      color: #4B5563
+      font-family: Inter
+      font-size: 12px
+      font-weight: 500
+
+  .futureDay
+    >p
+      color: #6B7280!important
+      opacity: 0.6
+  .isToday
+    >p
+      background: rgba(247, 35, 247, 0.15)
+      border-radius: 6px
+      padding: 4px 6px
+      color: #030712
+      font-weight: 600
+  .isPastDay
+    >p
+      color: #9CA3AF!important
+
+.navButton
+  &:focus
+    background: #fff
+  &:hover
+    background: rgba(26, 37, 52, 0.05)
+
+//---- POST POP-OVER
+.postPopover
+  display: flex
+  flex-direction: column
+  .postStatusBanner
+    display: flex
+    align-items: center
+    padding: 16px
+    background: #0EA5E9
+    justify-content: space-between
+    color: #F9FAFB
+    .postStatus
+      font-size: 10px
+      font-weight: 700
+    >p //date
+      font-size: 12px
+      >span
+        font-weight: 600
+        margin-left: 7px
+  .controlsRow
+    display: flex
+    align-items: center
+    justify-content: space-between
+    padding: 16px 17px
+    .iconContainer
+      display: flex
+      justify-content: center
+      align-items: center
+      height: 32px
+      aspect-ratio: 1/1
+      border-radius: 4px
+      transition: 0.4s
+      &:hover
+        background: #f5f6f6
+      svg
+        fill: #6B7280
+        path
+          fill: #6B7280
+    .leftPart
+      display: flex
+      align-items: center
+      gap: 8px
+      img
+        height: 18px
+        border-radius: 50%
+      .tagIcon
+      .horizontalDotsIcon
+    .rightPart
+      display: flex
+      align-items: center
+      gap: 8px
+      .calendarEditIcon
+      .editBtn
+        height: 32px
+        padding: 0 11px
+        font-size: 12px
+        color: #374151
+        border-radius: 6px
+        border: 1px solid #E5E7EB
+        background: #FFF
+      .buttonWithDropdown
+        display: flex
+        background: #111827
+        height: 32px
+        border-radius: 6px
+        align-items: center
+        color: #F9FAFB
+        font-family: Inter
+        font-size: 12px
+        font-weight: 500
+        button
+          padding: 0 14px
+          height: 100%
+
+        .btnDropdownTrigger
+          display: flex
+          align-items: center
+          height: 100%
+          >span
+            height: 16px
+            width: 1px
+            background: #F9FAFB
+            display: block
+            border-radius: 10px
+            // margin: 0 12px
+          >svg
+            padding: 0 13px
+            height: 5px
+            path
+              fill: #F9FAFB
+  .socialTabs
+    display: flex
+    margin: 17px
+    align-items: center
+    gap: 7px
+    .eachSocialDiv
+      padding: 6px 4px
+      display: flex
+      align-items: center
+      border-radius: 6px
+      gap: 4px
+      width: 28px
+      justify-content: center
+      transition: 0.3s
+      background: #F9FAFB
+      overflow: hidden
+      align-items: center
+      >p
+        font-size: 10px
+        color: #374151
+        font-weight: 600
+        text-transform: capitalize
+        transition: 0.3s
+        white-space: nowrap
+        transform: translateY(-0.5px)
+      >svg
+        // transform: scale(1.2)
+        height: 16px
+    .activeEachSocial
+      // background: rgba(71, 100, 246, 0.15)
+      padding: 6px 8px
+      // width: 80px
+      >svg
+        min-width: 16.8px
+      >p
+  .visibleTab
+    display: block
+  .animatedTab
+    animation: bottomTop 0.3s
+  .hiddenTab
+    display: none
+  .tagsRow
+    padding: 0 17px
+    padding-bottom: 16px
+    display: flex
+    align-items: center
+    gap: 6px
+  >hr
+    border-top-color: #E5E7EB
+
+.tag
+  display: flex
+  align-items: center
+  border-radius: 12px
+  border: 1px solid #E5E7EB
+  gap: 6px
+  width: fit-content
+  padding: 4.5px 7px
+  &:hover
+    .dotContainer
+      span
+        opacity: 0
+      svg
+        opacity: 1
+  >p
+    color: #374151
+    font-size: 10px
+    font-weight: 500
+  .dotContainer
+    position: relative
+    width: 8px
+    aspect-ratio: 1/1
+    span
+      position: absolute
+      display: block
+      height: 100%
+      width: 100%
+      border-radius: 50%
+      opacity: 1
+      top: 0
+      left: 0
+    svg
+      position: absolute
+      display: block
+      height: 100%
+      width: 100%
+      border-radius: 50%
+      top: 0
+      opacity: 0
+      left: 0
+      // transition: .35s
+
+.confirmDate
+  margin: 0 auto
+  width: calc(100% - 0.75rem * 2)
+  border-radius: 6px
+  box-sizing: border-box
+  display: flex
+  justify-content: center
+  margin-top: 17px
+  height: 32px
+  background: #22C55E
+  margin-bottom: 0.75rem
+  font-family: Inter
+  color: #F9FAFB
+  font-size: 12px
+  font-weight: 600
+  &:hover
+    background: #22C55E
+
+.showMoreModal
+  position: absolute
+  animation: Fade 0.2s
+  padding: 0
+  display: flex
+  flex-direction: column
+  justify-content: center
+  align-items: center
+  gap: 5px
+  height: fit-content
+  padding: 7px 0
+  border-radius: 6px
+  border: 1px solid var(--Greys-grey-200, #E5E7EB)
+  background: #FFF
+  box-shadow: 0px 4px 6px 0px rgba(0, 0, 0, 0.09)
+  .showMoreEventContainer
+    width: 100%

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="13" viewBox="0 0 156 13" fill="none">
+  <rect x="141" y="4" width="9" height="9" fill="white"/>
+  <path d="M146 5C146 2.23858 148.239 0 151 0C153.761 0 156 2.23858 156 5C156 7.76142 153.761 10 151 10C148.239 10 146 7.76142 146 5Z" fill="#F3F4F6"/>
+  <rect width="9" height="9" transform="matrix(-1 0 0 1 11 4)" fill="white"/>
+  <path d="M10 5C10 2.23858 7.76142 0 5 0C2.23858 0 0 2.23858 0 5C0 7.76142 2.23858 10 5 10C7.76142 10 10 7.76142 10 5Z" fill="#F3F4F6"/>
+</svg>

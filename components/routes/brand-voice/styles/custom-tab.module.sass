@@ -1,0 +1,266 @@
+// Variables
+$grey-background: var(--Greys-grey-100, #F3F4F6)
+$radius: var(--Radius, 6px)
+
+.containerAddBrandVoice
+  width: 504px
+  height: 480px
+
+.header
+  width: 504px
+  height: 132px
+  flex-shrink: 0
+  background: $grey-background
+  padding: 0 24px
+  border-radius: 6px 6px 0 0
+  .gridContainer
+    display: grid
+    grid-template-columns: 1fr
+    grid-template-rows: 90px
+
+    h2
+      color: var(--Greys-grey-950, #030712)
+      leading-trim: both
+      text-edge: cap 
+      font-size: 18px
+      font-style: normal
+      font-weight: 600
+      line-height: 160%  
+
+    .buttonContainer
+      display: flex
+      justify-content: center
+      align-items: center
+      color: black
+
+      .button
+        position: relative
+        width: 136px
+        height: 49px
+        flex-shrink: 0
+        display: flex
+        justify-content: center
+        align-items: center
+        cursor: pointer 
+        color: var(--Greys-grey-500, #6B7280)
+        leading-trim: both
+        text-edge: cap
+        font-family: Inter
+        font-size: 14px
+        font-style: normal
+        font-weight: 400 
+        letter-spacing: -0.154px
+        display: flex
+        gap: 5px
+        &.selected
+          border-radius: $radius
+          background: #FFF
+  svg
+    width: 16px
+    height: 16px
+    fill: #6B7280
+
+.button[aria-selected="true"]
+  background-color: #ffffff !important
+  color: var(--Greys-grey-800, #1F2937) !important
+  leading-trim: both !important
+  text-edge: cap !important
+  font-size: 14px !important
+  font-style: normal !important
+  font-weight: 600 !important
+  letter-spacing: -0.154px !important
+
+  svg
+    fill: #1F2937 !important
+ 
+
+  &::before
+    content: url('/icons/selector.svg')
+    position: absolute
+    width: 11%
+    height: 1rem
+    bottom: 2%
+    left: -2%
+    transform: translateX(-50%)
+
+
+.specialButton
+  position: relative
+  width: 136px
+  height: 49px
+  flex-shrink: 0
+  display: flex
+  justify-content: center
+  align-items: center
+  cursor: pointer
+  color: var(--Greys-grey-500, #6B7280)
+  leading-trim: both
+  text-edge: cap
+  font-family: Inter
+  font-size: 14px
+  font-style: normal
+  font-weight: 400
+  letter-spacing: -0.154px
+  gap: 5px
+
+  &.selected
+    border-radius: $radius
+    background: #FFF
+
+
+
+.specialButton[aria-selected="true"]
+  background-color: #ffffff !important
+  color: var(--Greys-grey-800, #1F2937) !important
+  leading-trim: both !important
+  text-edge: cap !important
+  font-size: 14px !important
+  font-style: normal !important
+  font-weight: 600 !important
+  letter-spacing: -0.154px !important
+
+  &::before
+    content: url('/icons/selector2.svg')
+    position: absolute
+    width: 11%
+    height: 1rem
+    bottom: 2%
+    left: -2%
+    transform: translateX(-50%)
+  svg
+    fill: #1F2937 !important
+
+
+.textArea
+    width:455px
+    height: 210px
+    margin: 12px auto 0 auto 
+    padding: 12px  
+    resize: none
+    color: var(--Greys-grey-800, #1F2937) 
+    font-size: 14px
+    font-style: normal
+    font-weight: 400
+    line-height: 170% 
+
+ 
+.bottomButtons
+  position: absolute
+  bottom: 20px
+  left: 20px
+  right: 20px
+  display: flex
+  justify-content: space-between
+  gap: 10px
+
+.analyzeButton
+  background: #F723F7 
+  color: var(--Greys-grey-50, #F9FAFB)
+  font-family: Inter
+  font-size: 14px
+  font-style: normal
+  font-weight: 600
+  line-height: 24px  
+  &:hover
+    background: #dc1dd8 !important
+
+.analyzeButtonDisabled
+  background: #F3F4F6 !important
+  color: var(--Greys-grey-300, #D1D5DB)
+  font-size: 14px
+  font-style: normal
+  font-weight: 600
+  line-height: 24px
+
+.textAreaFooter
+  display: flex
+  justify-content: space-between
+  margin-top: 8px
+  font-size: 12px
+  color: #6B7280
+
+.minWords
+  color: #9CA3AF
+  font-size: 12px
+  font-style: normal
+  font-weight: 400
+  line-height: 160%
+
+.charCount
+  width: 31px
+  height: 20px
+  border-radius: 6px
+  background: #F0F1F3
+  text-align: center
+  display: flex
+  align-items: center
+  justify-content: center
+
+.uploadFooter
+  display: flex
+  justify-content: space-between
+  margin-top: 8px
+  font-size: 12px
+  color: #9CA3AF
+
+.uploadInfo 
+  color: #9CA3AF
+  font-size: 12px
+  font-style: normal
+  font-weight: 400
+  line-height: 160%
+
+  
+
+.flexCenter
+  display: flex
+  align-items: center
+
+  
+.fixedSizeButton
+  width: 170px
+  height: 49px
+
+.selected
+  background-color: #f0f0f0
+  border-color: #999
+
+.marginTopAuto
+  margin: 12px auto 0 auto
+
+.inputField
+  width: 456px !important
+
+.error
+  color: #E23636
+  font-size: 14px
+  padding: 5px
+
+.cancelButton
+    background-color: #FFF
+    border-radius: 6px
+    border: 1px solid var(--Greys-grey-200, #E5E7EB)
+    color: var(--Greys-grey-700, #374151)
+
+.customTabTooltip
+  display: flex
+  width: 185px
+  padding: 8px 10px 10px 10px
+  justify-content: center
+  align-items: center
+  color: var(--Greys-grey-50, #F9FAFB)
+  font-size: 10px
+  font-style: normal
+  font-weight: 700
+  line-height: 18px
+  z-index: 10000
+
+.infoIconContainer
+  display: flex
+  align-items: center
+  justify-content: center
+  gap: 10px
+  
+.iconSize 
+  width: 16px
+  height: 16px

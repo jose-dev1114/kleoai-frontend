@@ -1,0 +1,227 @@
+@import "../../../styles/_animation";
+
+.overlayModal {
+  left: 0;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  justify-content: center;
+  z-index: 99999;
+  width: 100%;
+  overflow: hidden;
+  background-color: rgba(#030712, 0.7);
+  animation: fade 0.25s cubic-bezier(0.47, 0, 0.745, 0.715);
+
+  .subscriptionModal {
+    border-radius: var(--radius-rounded-lg, 8px);
+    border: 1px solid var(--border-border-border, #e4e4e7);
+    background: white;
+    box-shadow: 0px 4px 6px -4px rgba(0, 0, 0, 0.1),
+      0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+ 
+    min-width: min(900px, 90vw);
+    min-height: min(700px, 80vh);
+  width: 1252px !important;
+height: 900px !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    outline: none;
+    position: relative;
+    animation: topBottom 0.3s cubic-bezier(0.47, 0, 0.745, 0.715);
+    
+    .closebutton {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 8px;
+      border-radius: 8px;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.9);
+      transition: all 0.3s ease-in-out;
+      
+      svg {
+        width: 12px;
+        transition: stroke 0.3s ease-in-out;
+        
+        path {
+          stroke: #030712;
+        }
+      }
+  
+      &:hover {
+        background: rgba(255, 255, 255, 1);
+        svg path {
+          stroke: #7d7e84;
+        }
+      }
+    }
+  
+    .content {
+      width: 100%;
+      flex: 1;
+      background-color: #fefefe; 
+      position: relative;
+      overflow-y: auto;
+      border-radius: 0 0 8px 8px !important;
+      display: flex;
+      align-items: center;
+      padding: 24px 0;
+      
+      .planCardsGrid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        width: 100%;
+        padding: 0 24px;
+        
+        @media (max-width: 1200px) {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+        
+        @media (max-width: 768px) {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+      }
+    }
+       .title {
+        text-align: center;
+        width: 100%;
+        margin-top: clamp(24px, 4vh, 32px); 
+        color: var(--Greys-grey-950, #030712);
+        font-family: Inter;
+        font-size: clamp(24px, 4vw, 24px);
+        font-style: normal;
+        font-weight: 700;
+        line-height: 1.4;
+        margin-bottom: 28px;
+      }
+    .headerpart {
+      width: 100%;
+      padding: 0 clamp(24px, 4vw, 48px);
+      text-align: center;
+      
+   
+  
+      p {
+        color: var(--Greys-grey-500, #6b7280);
+        font-family: Inter;
+        font-size: clamp(14px, 2.5vw, 16px);
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.5;
+        margin-bottom: 32px;
+      }
+
+      .socialIcons {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 32px;
+      }
+
+      .planToggleContainer {
+        display: flex;
+        justify-content: right; 
+      }
+    }
+  }
+  
+  /* Mobile-specific adjustments */
+  @media (max-width: 768px) {
+    .subscriptionModal {
+      width: 95vw;
+      height: 95vh;
+      min-width: 320px;
+      min-height: 600px;
+      
+   
+      
+      .headerpart {
+        padding: 0 16px;
+        
+        h2 {
+          font-size: 24px;
+        }
+        
+        p {
+          font-size: 14px;
+        }
+      }
+      
+      .closebutton {
+        top: 16px;
+        right: 16px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 50%;
+        padding: 12px;
+      }
+    }
+  }
+  
+  /* Extra small devices */
+  @media (max-width: 480px) {
+    .subscriptionModal {
+      width: 100vw;
+      height: 100vh;
+      min-width: 100vw;
+      min-height: 100vh;
+      border-radius: 0;
+      
+      .content {
+     
+        
+        .planCardsGrid {
+          gap: 12px;
+     
+        }
+      }
+      
+      .headerpart {
+        padding: 0 12px;
+        
+        .socialIcons {
+          margin-bottom: 24px;
+        }
+        
+        .planToggleContainer {
+          margin-bottom: 16px;
+        }
+      }
+    }
+  }
+  
+  /* Large screens */
+  @media (min-width: 1400px) {
+    .subscriptionModal {
+      .content .planCardsGrid {
+        max-width: 1050px;
+        gap: 10px;
+      }
+    }
+  }
+}
+
+/* Animation keyframes */
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes topBottom {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

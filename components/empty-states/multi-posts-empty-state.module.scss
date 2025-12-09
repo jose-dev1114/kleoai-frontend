@@ -1,0 +1,74 @@
+.multiPostsContainer {
+  .card {
+    width: 29.25rem;
+    text-align: center;
+    border-radius: 0.5rem;
+    height: 21.563rem;
+    padding-bottom: 1rem;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    box-shadow: unset !important;
+
+    .cardContent {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+
+      .iconWrapper {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: -0.5rem;
+      }
+
+      .title {
+        font-size: 1.125rem;
+        font-weight: 600;
+      }
+
+      .description {
+        color: #6b7280;
+        margin-top: 1rem;
+        font-size: 0.875rem;
+      }
+
+      .button {
+        display: flex;
+        align-items: center;
+        padding: 10px 14px;
+        border-radius: 5px;
+        font-size: 0.875rem;
+        font-weight: normal;
+        transition: opacity 0.2s ease-in-out;
+        cursor: pointer;
+        margin-top: 1rem;
+
+        &.drafts {
+          background-color: #7c3aed;
+          color: white;
+        }
+
+        &.scheduled {
+          background-color: #2563eb;
+          color: white;
+        }
+
+        &.posted {
+          background-color: #059669;
+          color: white;
+        }
+
+        &.failed {
+          background-color: #dc2626;
+          color: white;
+        }
+
+        &:hover {
+          opacity: 0.9;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+
+/* Custom styles for the react-photo-view component */
+.photo-view-mask {
+  background-color: rgba(0, 0, 0, 0.5) !important; /* Semi-transparent background */
+  backdrop-filter: blur(5px); /* Add blur effect */
+}
+
+/* Make the image view background transparent */
+.PhotoView-Portal {
+  background: transparent !important;
+}
+
+/* Style for the image container */
+.PhotoView-Slider__Backdrop {
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}

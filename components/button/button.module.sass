@@ -1,0 +1,56 @@
+@import "../../styles/_sassVariables"
+
+.theButton
+  background: none
+  border: none
+  color: $textLight
+  font-weight: 600
+  box-sizing: border-box
+  font-size: 14px
+  cursor: pointer
+  align-items: center
+  gap: 5px
+  display: flex
+  padding: 9px 19px
+  height: fit-content
+  border-radius: 7px
+  transition: 0.05s
+  &:active
+    transform: scale(0.95)
+  &:disabled
+    cursor: default
+    transform: scale(1)!important
+    opacity: 0.6
+    pointer-events: none
+  svg
+    height: 14px
+.noScale
+  &:active
+    transform: scale(1)!important
+
+.none
+  svg
+    // fill: #2B2335
+
+.purple
+  background: $primary
+  transition: 0.2s
+  color: #fff
+  font-family: 'Inter', sans-serif
+  &:hover
+    background: #8273e0
+  svg
+    fill: #2B2335
+
+.grey
+  background: #D4CCDE
+  font-weight: 600
+  svg
+    fill: #2B2335
+
+.default
+  background: #322740
+  color: $textLight
+  font-weight: 500
+  svg
+    fill: #fff
